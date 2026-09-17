@@ -186,10 +186,10 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 	ADD_TRAIT(H, TRAIT_MEDIUMARMOR, TRAIT_GENERIC)
 	ADD_TRAIT(H, TRAIT_HEAVYARMOR, TRAIT_GENERIC)
 	ADD_TRAIT(H, TRAIT_STEELHEARTED, TRAIT_GENERIC)
-	H.STASTR = 16
+	H.STASTR = 14
 	H.STASPD = 10
-	H.STACON = 16
-	H.STAWIL = 16
+	H.STACON = 15
+	H.STAWIL = 15
 	H.STAINT = 14 // I'm sure this stat line up is FINE...
 	gloves = /obj/item/clothing/gloves/roguetown/plate
 	wrists = /obj/item/clothing/wrists/roguetown/bracers

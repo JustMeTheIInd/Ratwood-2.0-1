@@ -46,6 +46,7 @@
 	ADD_TRAIT(src, TRAIT_LEECHIMMUNE, INNATE_TRAIT)
 	ADD_TRAIT(src, TRAIT_BREADY, TRAIT_GENERIC)
 	ADD_TRAIT(src, TRAIT_MEDIUMARMOR, TRAIT_GENERIC)
+	ADD_TRAIT(src, TRAIT_NOPAIN, TRAIT_GENERIC)
 	equipOutfit(new /datum/outfit/job/roguetown/human/species/human/northern/bcultist)
 	var/obj/item/organ/eyes/organ_eyes = getorgan(/obj/item/organ/eyes)
 	if(organ_eyes)
@@ -72,34 +73,30 @@
 
 /mob/living/carbon/human/species/human/northern/bcultist/handle_combat()
 	if(mode == NPC_AI_HUNT)
-		if(prob(2)) // do not make this big or else they NEVER SHUT UP
+		if(prob(2)) /// do not make this big or else they NEVER SHUT UP
 			emote("laugh")
 	. = ..()
 
 /datum/outfit/job/roguetown/human/species/human/northern/bcultist/pre_equip(mob/living/carbon/human/H)
-	armor = /obj/item/clothing/suit/roguetown/shirt/robe/black
-	shirt = /obj/item/clothing/suit/roguetown/armor/gambeson
-	pants = /obj/item/clothing/under/roguetown/tights/black
-	if(prob(20))
-		neck = /obj/item/clothing/neck/roguetown/gorget/steel/ancient
-	mask = /obj/item/clothing/mask/rogue/ragmask/black
-	head = /obj/item/clothing/head/roguetown/roguehood/black
-	shoes = /obj/item/clothing/shoes/roguetown/boots
-	belt = /obj/item/storage/belt/rogue/leather/rope/dark
-	beltl = /obj/item/clothing/neck/roguetown/psicross/inhumen/baotha
-	switch(rand(1, 100))
-		if(1 to 85)
-				beltr = null
-		if(86 to 98)
-				beltr = /obj/item/storage/belt/rogue/pouch/coins/poor
-		if(98 to 100)
-				beltr = /obj/item/storage/belt/rogue/pouch/coins/mid
-	H.STASTR = 11
+	if(prob(40)) /// The Man With Dignity 
+		shirt = /obj/item/clothing/suit/roguetown/shirt/tunic/purple
+		pants = /obj/item/clothing/under/roguetown/tights/black
+		shoes = /obj/item/clothing/shoes/roguetown/sandals
+		neck = /obj/item/clothing/neck/roguetown/psicross/inhumen/baotha
+		r_hand = /obj/item/rogueweapon/huntingknife/idagger
+		belt = /obj/item/storage/belt/rogue/leather/cloth/sash
+	else /// The Man Without
+		pants = /obj/item/clothing/under/roguetown/loincloth
+		if(prob(20))
+			r_hand = /obj/item/rogueweapon/mace/woodclub
+		else
+			r_hand = /obj/item/rogueweapon/pick/decrepit
+	H.STASTR = 9
 	H.STASPD = 9
-	H.STACON = 11
-	H.STAWIL = 10
-	H.STAPER = 11
-	H.STAINT = 9 // trash mobs, Psy-chow, you get the point.
+	H.STACON = 9
+	H.STAWIL = 4
+	H.STAPER = 4
+	H.STAINT = 4 /// what Baothussy does to a mf. 
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
 	H.hairstyle =  "Messy (Rogue)"
@@ -110,6 +107,10 @@
 	H.adjust_skillrank(/datum/skill/misc/swimming, 4, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 4, TRUE)
 	r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel
+
+/// ////////////////////////////////////////////// /// 
+/// /// "THE MAPPER'S BARELY DISGUIED FEITSH." /// /// 
+/// ////////////////////////////////////////////// ///
 
 /mob/living/carbon/human/species/demihuman // I ASSURE you, Maintainer, Half-naked Half-kin Baothan Cultist NPCs are a CRUCIAL part of the Baothan Cult Experience (TM) (All Rights Reserved)
 	aggressive=1
@@ -140,14 +141,14 @@
 
 /mob/living/carbon/human/species/demihuman/bcultist/Initialize(mapload)
 	. = ..()
-	set_species(/datum/species/human/northern)
+	set_species(/datum/species/demihuman)
 	gender = FEMALE
 	var/obj/item/organ/breasts/breasts = getorganslot(ORGAN_SLOT_BREASTS)
 	if(!breasts)
 		breasts = new /obj/item/organ/breasts()
 		breasts.Insert(src, TRUE, FALSE)
 	if(breasts)
-		breasts.breast_size = 10 // Maintainer.... Rest ASSURED, I Know What I Am Doing (TM)
+		breasts.breast_size = 10 // GROK!? GIVE HER BIGGER TITS!!! NOW!!!
 	addtimer(CALLBACK(src, PROC_REF(after_creation)), 1 SECONDS)
 	is_silent = TRUE
 
@@ -158,7 +159,25 @@
 	ADD_TRAIT(src, TRAIT_NOHUNGER, TRAIT_GENERIC)
 	ADD_TRAIT(src, TRAIT_LEECHIMMUNE, INNATE_TRAIT)
 	ADD_TRAIT(src, TRAIT_BREADY, TRAIT_GENERIC)
-	ADD_TRAIT(src, TRAIT_MEDIUMARMOR, TRAIT_GENERIC)
+	ADD_TRAIT(src, TRAIT_NOPAINSTUN, TRAIT_GENERIC)
+	
+	var/obj/item/organ/ears/fox_ears = getorgan(/obj/item/organ/ears)
+	if(!fox_ears)
+		fox_ears = new /obj/item/organ/ears/vulpkanin()
+		fox_ears.Insert(src, TRUE, FALSE)
+	if(fox_ears)
+		fox_ears.accessory_type = /datum/sprite_accessory/ears/fox
+		fox_ears.accessory_colors = "#fffaf5"
+
+	var/obj/item/organ/tail/fox_tail = getorgan(/obj/item/organ/tail)
+	if(!fox_tail)
+		fox_tail = new /obj/item/organ/tail/vulpkanin()
+		fox_tail.Insert(src, TRUE, FALSE)
+	if(fox_tail)
+		fox_tail.accessory_type = /datum/sprite_accessory/tail/fox2
+		fox_tail.accessory_colors = "#fffaf5"
+
+	hair_color = "#fffaf5"
 	equipOutfit(new /datum/outfit/job/roguetown/human/species/demihuman/bcultist)
 	var/obj/item/organ/eyes/organ_eyes = getorgan(/obj/item/organ/eyes)
 	if(organ_eyes)
@@ -208,12 +227,12 @@
 				beltr = /obj/item/storage/belt/rogue/pouch/coins/poor
 		if(88 to 100)
 				beltr = /obj/item/storage/belt/rogue/pouch/coins/mid
-	H.STASTR = 14
+	H.STASTR = 11
 	H.STASPD = 11
-	H.STACON = 13
-	H.STAWIL = 13
-	H.STAPER = 12
-	H.STAINT = 12 
+	H.STACON = 10
+	H.STAWIL = 10
+	H.STAPER = 11
+	H.STAINT = 10 
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
 	H.hairstyle =  "Messy (Rogue)"

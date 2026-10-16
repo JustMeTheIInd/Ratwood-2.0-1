@@ -73,3 +73,17 @@
 		/obj/item/reagent_containers/glass/bottle = 10,
 		/obj/item/storage/roguebag = 10
 	)
+
+/obj/effect/spawner/lootdrop/ore
+	name = "random ore spawner"
+	desc = "You should not be seeing this. 4 counts of random ore. ranging from coal to silver."
+	lootcount = 4
+	loot = list(
+		/obj/item/rogueore/coal = 10
+		/obj/item/rogueore/tin = 7
+		/obj/item/rogueore/copper = 7
+		/obj/item/rogueore/cinnabar = 5
+		/obj/item/rogueore/iron = 5
+		/obj/item/rogueore/silver = 2
+		/obj/item/rogueore/gold = 2
+	)

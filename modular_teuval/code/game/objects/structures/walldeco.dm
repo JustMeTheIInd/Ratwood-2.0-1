@@ -22,7 +22,7 @@
 /obj/structure/fluff/walldeco/psybanner/tennite/pestra
 	name = "Pestran Banner"
 	icon_state = "pestrabanner"
-	desc = "A banner blessed by with the sickly greens, proudly proclaiming its faith and trust in the patronage of the Goddess of Medicine."
+	desc = "A banner blessed by the sickly greens, proudly proclaiming its faith and trust in the patronage of the Goddess of Medicine."
 	icon = 'modular_teuval/icons/decoration.dmi'
 
 /obj/structure/fluff/walldeco/psybanner/tennite/eora
@@ -35,7 +35,7 @@
 	name = "Noccite Banner"
 	icon_state = "nocbanner"
 	icon = 'modular_teuval/icons/decoration.dmi'
-	desc = "A banner of gleaming, deep blue, color most often associated with Noc, and his many blessings towards knowledge and the arcyne."
+	desc = "A banner of gleaming, deep blue. Color most often associated with Noc, and his many blessings towards knowledge and the arcyne."
 
 /obj/structure/fluff/walldeco/psybanner/tennite/necra
 	name = "Necran Banner"

@@ -2141,6 +2141,18 @@
 	},
 /turf/open/floor/rogue/grass,
 /area/rogue)
+"buU" = (
+/obj/structure/table/church/end,
+/obj/item/reagent_containers/glass/cup/silver{
+	pixel_y = 20;
+	pixel_x = -8
+	},
+/obj/item/reagent_containers/glass/bottle/rogue/wine/sourwine{
+	pixel_y = 18;
+	pixel_x = 5
+	},
+/turf/open/floor/rogue/churchmarble,
+/area/rogue)
 "bvf" = (
 /obj/structure/table/wood,
 /obj/structure/bars/shop,
@@ -2971,6 +2983,14 @@
 "bZx" = (
 /obj/structure/fluff/statue/knight/interior/r,
 /turf/closed/wall/mineral/rogue/decostone,
+/area/rogue)
+"bZA" = (
+/obj/structure/roguewindow/stained/silver{
+	icon_state = "stained-silver1";
+	desc = "A silver glass stained window proclaiming the living Gods of the Ten, United";
+	name = "tennite window"
+	},
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "bZU" = (
 /obj/effect/decal/cobbleedge{
@@ -7653,6 +7673,12 @@
 /obj/structure/mineral_door/wood/fancywood,
 /turf/open/floor/rogue/church,
 /area/rogue)
+"fsE" = (
+/obj/structure/closet/crate/roguecloset/inn,
+/obj/item/clothing/cloak/templar/undivided,
+/obj/item/clothing/cloak/undivided,
+/turf/open/floor/carpet/royalblack,
+/area/rogue)
 "fsV" = (
 /obj/structure/fluff/railing/border{
 	dir = 8
@@ -9639,6 +9665,21 @@
 /obj/structure/fluff/walldeco/rpainting/crown,
 /turf/closed/wall/mineral/rogue/decostone,
 /area/rogue)
+"gGL" = (
+/obj/structure/mineral_door/bars{
+	name = "Holy Relyc";
+	lockid = "priest";
+	locked = 1
+	},
+/obj/structure/curtain/directional/blue{
+	dir = 1
+	},
+/obj/structure/stairs/stone{
+	dir = 1;
+	color = "#e09dda"
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "gGO" = (
 /obj/structure/closet/crate/chest/neu_fancy,
 /obj/item/roguekey/manor,
@@ -11034,6 +11075,16 @@
 	},
 /turf/open/floor/rogue/dirt/road,
 /area/rogue)
+"hIB" = (
+/obj/machinery/light/rogue/firebowl/standing/blue{
+	pixel_y = 21;
+	pixel_x = 1
+	},
+/obj/structure/fluff/walldeco/psybanner/tennite/red{
+	pixel_y = 32
+	},
+/turf/open/floor/rogue/churchmarble,
+/area/rogue)
 "hIG" = (
 /obj/item/clothing/head/roguetown/roguehood/psydon,
 /turf/open/floor/rogue/concrete,
@@ -11368,6 +11419,19 @@
 /obj/item/reagent_containers/glass/cup/silver/small,
 /obj/item/reagent_containers/glass/cup/silver/small,
 /turf/open/floor/rogue/ruinedwood/chevron,
+/area/rogue)
+"hSW" = (
+/obj/structure/table/church/end,
+/obj/structure/fluff/psycross/copper{
+	pixel_y = 26;
+	layer = 2.7
+	},
+/obj/item/candle/candlestick/gold/single/lit{
+	pixel_y = 16
+	},
+/turf/open/floor/rogue/deserttile{
+	icon_state = "tilegreeny"
+	},
 /area/rogue)
 "hTg" = (
 /obj/structure/fluff/railing/wood{
@@ -11774,6 +11838,11 @@
 	},
 /obj/structure/bars/passage/shutter,
 /turf/open/floor/rogue/churchbrick,
+/area/rogue)
+"igk" = (
+/turf/open/floor/rogue/deserttile{
+	icon_state = "tilegreeny"
+	},
 /area/rogue)
 "igl" = (
 /obj/structure/fluff/walldeco/bigpainting/lake{
@@ -20648,6 +20717,14 @@
 	},
 /turf/open/floor/rogue/metal,
 /area/rogue)
+"opw" = (
+/obj/structure/mineral_door/wood/fancywood{
+	name = "Martyr's Chambers";
+	lockid = "priest";
+	locked = 1
+	},
+/turf/open/floor/rogue/churchbrick,
+/area/rogue)
 "oqG" = (
 /obj/structure/stairs/stone{
 	dir = 8
@@ -20777,6 +20854,15 @@
 	pixel_y = 5
 	},
 /turf/open/floor/rogue/hexstone,
+/area/rogue)
+"owk" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/turf/open/water/bath,
 /area/rogue)
 "owp" = (
 /obj/structure/fluff/railing/border{
@@ -25117,6 +25203,16 @@
 	},
 /turf/open/floor/carpet/inn_colored/pink2,
 /area/rogue)
+"rBm" = (
+/obj/structure/fluff/walldeco/psybanner/tennite/red{
+	pixel_y = 32
+	},
+/obj/machinery/light/rogue/firebowl/standing/blue{
+	pixel_y = 21;
+	pixel_x = 1
+	},
+/turf/open/floor/rogue/churchmarble,
+/area/rogue)
 "rBw" = (
 /obj/structure/fluff/railing/border{
 	dir = 9
@@ -28473,6 +28569,15 @@
 /obj/effect/decal/cleanable/dirt/cobweb,
 /turf/open/floor/rogue/tile/brownbrick,
 /area/rogue)
+"tYg" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/turf/open/water/bath,
+/area/rogue)
 "tYk" = (
 /obj/item/clothing/head/roguetown/helmet/sallet/iron,
 /turf/open/floor/rogue/concrete,
@@ -30460,6 +30565,18 @@
 /obj/item/storage/belt/rogue/leather/black,
 /obj/item/storage/backpack/rogue/satchel,
 /turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue)
+"vsQ" = (
+/obj/structure/table/church/m,
+/obj/item/rogueweapon/sword/long/martyr{
+	pixel_y = -5
+	},
+/obj/item/clothing/cloak/martyr{
+	pixel_y = 10
+	},
+/turf/open/floor/rogue/deserttile{
+	icon_state = "tilegreeny"
+	},
 /area/rogue)
 "vsX" = (
 /obj/structure/table/wood/poor,
@@ -33378,6 +33495,18 @@
 	},
 /turf/open/floor/rogue/blocks/stonered/tiny,
 /area/rogue)
+"xuT" = (
+/obj/structure/table/church,
+/obj/item/candle/candlestick/silver/lit{
+	pixel_y = 15;
+	pixel_x = -7
+	},
+/obj/structure/roguemachine/mail{
+	pixel_y = -32;
+	mailtag = "Church - Martyr's Chambers"
+	},
+/turf/open/floor/rogue/churchmarble,
+/area/rogue)
 "xvc" = (
 /obj/structure/fluff/walldeco/church/line{
 	dir = 8
@@ -33649,6 +33778,19 @@
 	pixel_y = 13
 	},
 /turf/open/floor/rogue/blocks/stonered/tiny,
+/area/rogue)
+"xCT" = (
+/obj/structure/fluff/psycross/copper{
+	pixel_y = 26;
+	layer = 2.7
+	},
+/obj/structure/table/church,
+/obj/item/candle/candlestick/gold/single/lit{
+	pixel_y = 16
+	},
+/turf/open/floor/rogue/deserttile{
+	icon_state = "tilegreeny"
+	},
 /area/rogue)
 "xCV" = (
 /obj/structure/fluff/railing/fence/flimsy,
@@ -93729,20 +93871,20 @@ ejM
 nrh
 qLg
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 rce
 rce
@@ -94161,20 +94303,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+rGI
+nrh
+bZA
+nrh
+rGI
+fYe
 rce
 rce
 rce
@@ -94593,20 +94735,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nrh
+nmj
+yjs
+fsE
+nrh
+fYe
 rce
 rce
 rce
@@ -95025,20 +95167,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+rGI
+bZA
+rGI
+bZA
+jcN
+jcN
+osO
+uEK
+fYe
 rce
 rce
 rce
@@ -95457,20 +95599,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+rGI
+nrh
+uGU
+nrh
+rGI
+nrh
+uUU
+nrh
+nrh
+drU
+drU
+nrh
+vRR
+fYe
 rce
 rce
 rce
@@ -95889,20 +96031,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nrh
+xCT
+tYg
+rfp
+nrh
+rBm
+qHc
+wXA
+xsZ
+wXA
+wXA
+xuT
+aXu
+fYe
 rce
 rce
 rce
@@ -96321,20 +96463,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+bZA
+vsQ
+igk
+igk
+gGL
+qHc
+qHc
+qHc
+irN
+qHc
+rCb
+ayv
+aXu
+fYe
 rce
 rce
 rce
@@ -96753,20 +96895,20 @@ oug
 wJC
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nrh
+hSW
+owk
+fkj
+nrh
+hIB
+qHc
+wXA
+xsZ
+wXA
+wXA
+buU
+aXu
+fYe
 rce
 rce
 rce
@@ -97185,20 +97327,20 @@ oug
 oug
 wJC
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+rGI
+nrh
+uGU
+nrh
+rGI
+nrh
+opw
+nrh
+rGI
+kzg
+kzg
+kzg
+aXu
+fYe
 rce
 rce
 rce

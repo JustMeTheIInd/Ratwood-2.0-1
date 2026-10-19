@@ -189,7 +189,7 @@
 /datum/outfit/job/roguetown/wretch/desertermaa/pre_equip(mob/living/carbon/human/H)
 	..()
 	if(H.mind)
-		var/weapons = list("Warhammer & Shield","Sabre & Shield","Axe & Shield","Billhook","Greataxe","Halberd","Crossbow",)
+		var/weapons = list("Warhammer & Shield","Sabre & Shield","Axe & Shield","Billhook","Greataxe","Halberd","Crossbow","Urumi & Shield")
 		var/weapon_choice = input(H, "Choose your weapon.", "TAKE UP ARMS") as anything in weapons
 		H.set_blindness(0)
 		switch(weapon_choice)
@@ -215,6 +215,9 @@
 			if("Greataxe")
 				r_hand = /obj/item/rogueweapon/greataxe
 				backl = /obj/item/rogueweapon/scabbard/gwstrap
+			if("Urumi & Shield")
+				r_hand = /obj/item/rogueweapon/whip/urumi
+				backl = /obj/item/rogueweapon/shield/iron
 	H.verbs |= list(/mob/living/carbon/human/mind/proc/setorderswretch)
 	if(H.mind)
 		H.mind.AddSpell(new /obj/effect/proc_holder/spell/invoked/order/retreat)
@@ -385,6 +388,9 @@
 
 /obj/effect/proc_holder/spell/invoked/order
 	name = ""
+	overlay_icon = 'icons/mob/actions/orders.dmi'
+	action_icon = 'icons/mob/actions/orders.dmi'
+	sound = 'sound/magic/inspire_02.ogg'
 	range = 5
 	associated_skill = /datum/skill/misc/athletics
 	devotion_cost = 0
@@ -393,15 +399,13 @@
 	releasedrain = 80
 	recharge_time = 2 MINUTES
 	miracle = FALSE
-	sound = 'sound/magic/inspire_02.ogg'
-
 
 /obj/effect/proc_holder/spell/invoked/order/retreat
 	name = "Tactical Retreat!"
 	chargedrain = 0
 	chargetime = 0
 	desc = "Gives 3 SPD for your brothers!"
-	overlay_state = "movemovemove"
+	overlay_state = "move"
 
 /obj/effect/proc_holder/spell/invoked/order/retreat/cast(list/targets, mob/living/user)
 	. = ..()
@@ -445,7 +449,7 @@
 /obj/effect/proc_holder/spell/invoked/order/bolster
 	name = "Hold the Line!"
 	desc = "Gives 2 CON and 3 WIL for your brothers!"
-	overlay_state = "takeaim"
+	overlay_state = "hold"
 	chargedrain = 0
 	chargetime = 0
 
@@ -487,7 +491,7 @@
 
 /obj/effect/proc_holder/spell/invoked/order/brotherhood
 	name = "For the Brotherhood!"
-	desc = "Your brothers won't feel any pain for a bit, also it'll help them get back on feet!"
+	desc = "Orders an underling to stand up and fight without fear or pain."
 	overlay_state = "onfeet"
 	chargedrain = 0
 	chargetime = 0

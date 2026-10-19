@@ -1597,9 +1597,11 @@
 	highlight.layer = ABOVE_HUD_LAYER + 0.9 + (slot_index * 0.001)
 	highlight.plane = ABOVE_HUD_PLANE
 	animate(highlight, alpha = 0, time = 20, easing = EASE_IN)
-	spawn(20)
-		if(highlight_tokens[slot_index] == current_token)
-			highlight.color = null
+	addtimer(CALLBACK(src, PROC_REF(clear_stale_highlight), highlight, slot_index, current_token), 20)
+
+/atom/movable/screen/zone_sel/proc/clear_stale_highlight(atom/movable/screen/hud_component/layer/highlight, slot_index, token)
+	if(highlight_tokens && highlight_tokens[slot_index] == token)
+		highlight.color = null
 
 /atom/movable/screen/zone_sel/robot
 	icon = 'icons/mob/screen_cyborg.dmi'
@@ -1771,6 +1773,18 @@
 	screen_loc = ui_backhudl
 	layer = SPLASHSCREEN_LAYER
 	plane = SPLASHSCREEN_PLANE
+	var/client/holder
+
+/atom/movable/screen/gameover/New(client/C)
+	. = ..()
+	holder = C
+	holder?.screen += src
+
+/atom/movable/screen/gameover/Destroy()
+	if(holder)
+		holder.screen -= src
+		holder = null
+	return ..()
 
 /atom/movable/screen/gameover/proc/Fade(out = FALSE, qdel_after = FALSE)
 	if(QDELETED(src))
@@ -2246,6 +2260,14 @@
 		to_chat(user, span_info("<b>Energy:</b> [round(L.energy, 0.1)] / [round(L.max_energy, 0.1)]"))
 	else
 		..()
+
+/atom/movable/screen/feint
+	name = "feint"
+	icon_state = "feintbar0"
+	icon = 'icons/mob/roguefeint.dmi'
+	screen_loc = rogueui_feint
+	layer = HUD_LAYER+0.1
+	mouse_opacity = 0
 
 /atom/movable/screen/heatstamover
 	name = ""

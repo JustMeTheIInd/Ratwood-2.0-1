@@ -22,72 +22,75 @@
 	var/parriable_intent = TRUE
 	/// Used in `checkdefense()` to see if the mob is able to dodge this intent
 	var/dodgeable_intent = TRUE
-	/// if above 0, this attack must be charged to reach full damage
+	/// If above 0, this attack must be charged to reach full damage.
 	var/chargetime = 0
-	/// how much fatigue is removed every second when at max charge
+	/// Amount of fatigue removed per tick of full charge.
 	var/chargedrain = 0
-	/// drain when we go off, regardless
+	/// Fatigue removed on release.
 	var/releasedrain = 1
-	/// extra drain from missing only, ALSO APPLIED IF ENEMY DODGES
+	/// Extra fatigue removed on missing the target, or if the enemy dodges.
 	var/misscost = 1
 	var/tranged = 0
-	/// turns off auto aiming, also turns off the 'swooshes'
+	/// Turns of auto-aim as well as the attack anim.
 	var/noaa = FALSE
+	/// Restores turf-click auto-aim on a noaa intent silently (so without the attack anim).
+	var/force_autoaim = FALSE
 	var/warnie = ""
 	var/pointer = 'icons/effects/mousemice/human_attack.dmi'
 	/// Simple unique charge icon
 	var/charge_pointer = null
 	/// Simple unique charged icon
 	var/charged_pointer = null
-	/// the cd invoked clicking on stuff with this intent
+	/// Invoked clickCD.
 	var/clickcd = CLICK_CD_MELEE
-	/// RTD unable to move for this duration after an attack without becoming off balance
+	/// Amount of time required to stay stationary after attack. Moving during this period incurs off-balance.
 	var/recovery = 0
-	/// list of stuff to say while charging
+	/// String list of chants during invoke.
 	var/list/charge_invocation
-	/// we can't shoot off early
+	/// Allowing shooting during charge.
 	var/no_early_release = FALSE
-	/// we cancel charging when changing mob direction, for concentration spells
+	/// Changing mob direction to cancel charge.
 	var/movement_interrupt = FALSE
-	/// we execute a proc with the same name when rmbing at range with no offhand intent selected
+	/// Executes a ranged RMB proc of the same name, with no off-hand intent selected.
 	var/rmb_ranged = FALSE
-	/// probably needed or something
 	var/tshield = FALSE
 	var/datum/looping_sound/chargedloop = null
 	var/keep_looping = TRUE
-	/// multiplied by weapon's force for damage
+	/// Multiplied damage modifier.
 	var/damfactor = 1
-	/// see armor_penetration
+	/// Multiplied armour penetration modifier.
 	var/penfactor = 0
 	/// Whether the intent itself has integrity damage modifier. Used for rend.
 	var/intent_intdamage_factor = 1
-	/// changes the item's attack type ("blunt" - area-pressure attack, "slash" - line-pressure attack, "stab" - point-pressure attack)
+	/// Intent's demolition mod. Applied to structures / objects and shields.
+	var/demolition_mod = 1
+	/// Changes the item's attack type ("blunt" - area-pressure attack, "slash" - line-pressure attack, "stab" - point-pressure attack)
 	var/item_d_type = "blunt"
 	var/charging_slowdown = 0
 	var/warnoffset = 0
 	var/swingdelay = 0
-	///causes a return in /attack() but still allows to be used in attackby(
+	var/swingdelay_type = SWINGDELAY_NORMAL
+	/// Causes a return in /attack() but still allows to be used in attackby()
 	var/no_attack = FALSE
-	///In tiles, how far this weapon can reach; 1 for adjacent, which is default
+	/// Range in tiles for melee attacks.
 	var/reach = 1
-	///THESE ARE FOR UNARMED MISSING ATTACKS
+	/// Unarmed miss string.
 	var/miss_text
-	///THESE ARE FOR UNARMED MISSING ATTACKS
+	/// Unarmed sound string.
 	var/miss_sound
-	/// Do I need my offhand free while using this intent?
+	/// Bool to toggle hether off-hand is required to be free or not.
 	var/allow_offhand = TRUE
-	/// How many consecutive peel hits this intent requires to peel a piece of coverage? May be overriden by armor thresholds if they're higher.
-	var/peel_divisor = 0
 	/// How much glow this intent has. Used for spells
 	var/glow_intensity = null
 	/// The color of the glow. Used for spells
 	var/glow_color = null
-	/// tracking mob_light
+	/// Used to store and track mob lights.
 	var/mob_light = null
-	/// The effect to be added (on top) of the mob while it is charging
+	/// The effect to be added (on top) of the mob while it is charging.
 	var/obj/effect/mob_charge_effect = null
 	/// Custom icon for its swingdelay.
 	var/custom_swingdelay = null
+
 	/// Effective range for penfactor to apply fully.
 	var/effective_range = null
 	/**
@@ -154,8 +157,9 @@
 		inspec += "\n<b>Effective Range:</b> [suffix] [effective_range] paces"
 	if(damfactor != 1)
 		inspec += "\n<b>Damage:</b> [damfactor]"
-	if(penfactor)
-		inspec += "\n<b>Armor Penetration:</b> [penfactor < 0 ? "NONE" : penfactor]"
+	inspec += "\n<b>Armor Penetration:</b> [penfactor > PEN_NONE ? colorgrade_rating(uppertext(item_d_type), penfactor) : "<font color='#808080'>NONE</font>"]"
+	if(masteritem)
+		inspec += " <span class='info'><a href='?src=[REF(masteritem)];explainpenfactor=1'>{?}</a></span>"
 	if(get_chargetime())
 		inspec += "\n<b>Charge Time</b>"
 	if(movement_interrupt)
@@ -183,8 +187,6 @@
 		inspec += "<font color='#f22'>Extremely Sluggish</font>"
 	else
 		inspec += "<font color='#d11'>Glacial</font>"
-	if(blade_class == BCLASS_PEEL)
-		inspec += "\nThis intent will peel the coverage off of your target's armor in non-key areas after [peel_divisor] consecutive hits.\nSome armor may have higher thresholds."
 	if(!allow_offhand)
 		inspec += "\nThis intent requires a free off-hand."
 	if(blade_class == BCLASS_EFFECT)
@@ -197,10 +199,33 @@
 				str +="|[bodyzone2readablezone(part)]|"
 			inspec += str
 	if(intent_intdamage_factor != 1)
-		var/percstr = abs(intent_intdamage_factor - 1) * 100
-		inspec += "\nThis intent deals [percstr]% [intent_intdamage_factor > 1 ? "more" : "less"] damage to integrity."
+		inspec += "\n<b>Integrity Damage:</b> [intent_intdamage_factor * 100]%"
+		if(masteritem)
+			inspec += " <span class='info'><a href='?src=[REF(masteritem)];explaindemolitionmod=1'>{?}</a></span>"
+	if(demolition_mod != 1)
+		inspec += "\n<b>Demolition Modifier:</b> [demolition_mod * 100]%"
+		if(masteritem)
+			inspec += " <span class='info'><a href='?src=[REF(masteritem)];explaindemolitionmod=1'>{?}</a></span>"
 	if(sharpness_penalty)
 		inspec += "\nThis intent will cost some sharpness for every attack made."
+	if(swingdelay > 0)
+		inspec += "\n<b>Attack Delay:</b> "
+		if(swingdelay <= 4)
+			inspec += "<font color='#fa4'>Moderate</font>"
+		else if(swingdelay <= 8)
+			inspec += "<font color='#f44'>Significant</font>"
+		else
+			inspec += "<font color='#f22'>Heavy</font>"
+	if(swingdelay_type)
+		inspec += " | Type: "
+		switch(swingdelay_type)
+			if(SWINGDELAY_NORMAL)
+				inspec += SPAN_TOOLTIP("The swing will be without any unusual effects.", "<font color='#e6e6e6'><u>Normal</u></font>")
+			if(SWINGDELAY_PENALTY)
+				inspec += SPAN_TOOLTIP("The swing will reduce my defense by a significant amount.", "<font color='#dab141'><u>Difficult</u></font>")
+			if(SWINGDELAY_CANCEL, SWINGDELAY_CANCELSLOW)
+				inspec += SPAN_TOOLTIP("I will have no chance to defend while swinging, and a strike against me will interrupt it.", "<font color='#a70d0d'><u>Rigid</u></font>")
+
 	if(blunt_chipping)
 		var/chip_strength
 		switch(blunt_chip_strength)
@@ -415,14 +440,14 @@
 /datum/intent/stab/militia
 	name = "militia stab"
 	damfactor = 1.1
-	penfactor = 50
+	penfactor = PEN_HEAVY
 
 /datum/intent/pick //now like icepick intent, we really went in a circle huh
 	name = "pick"
 	icon_state = "inpick"
 	attack_verb = list("picks","impales")
 	hitsound = list('sound/combat/hits/pick/genpick (1).ogg', 'sound/combat/hits/pick/genpick (2).ogg')
-	penfactor = 80
+	penfactor = PEN_BSTEEL
 	animname = "strike"
 	item_d_type = "stab"
 	blade_class = BCLASS_PICK
@@ -435,7 +460,7 @@
 	icon_state = "inpick"
 	attack_verb = list("picks","impales")
 	hitsound = list('sound/combat/hits/pick/genpick (1).ogg', 'sound/combat/hits/pick/genpick (2).ogg')
-	penfactor = 60
+	penfactor = PEN_BSTEEL
 	animname = "strike"
 	item_d_type = "stab"
 	blade_class = BCLASS_PICK
@@ -448,7 +473,7 @@
 	icon_state = "inpick"
 	attack_verb = list("stabs", "impales")
 	hitsound = list('sound/combat/hits/bladed/genstab (1).ogg', 'sound/combat/hits/bladed/genstab (2).ogg', 'sound/combat/hits/bladed/genstab (3).ogg')
-	penfactor = 60
+	penfactor = PEN_BSTEEL
 	damfactor = 1.1
 	clickcd = CLICK_CD_CHARGED
 	releasedrain = 4
@@ -526,7 +551,7 @@
 	misscost = 4
 	releasedrain = 1
 	swingdelay = 0
-	clickcd = 10
+	clickcd = CLICK_CD_QUICK
 	rmb_ranged = TRUE
 	blade_class = BCLASS_PUNCH
 	miss_text = "swing a fist at the air"
@@ -571,7 +596,7 @@
 	misscost = 5
 	releasedrain = 4	//More than punch cus pen factor.
 	swingdelay = 0
-	penfactor = 10
+	penfactor = PEN_NONE
 	blade_class = BCLASS_CUT
 	miss_text = "claw at the air"
 	miss_sound = "punchwoosh"
@@ -584,6 +609,7 @@
 	attack_verb = list("shoves", "pushes")
 	chargetime = 0
 	noaa = TRUE
+	force_autoaim = TRUE
 	rmb_ranged = TRUE
 	misscost = 5
 	item_d_type = "blunt"
@@ -610,6 +636,7 @@
 	attack_verb = list("grabs")
 	chargetime = 0
 	noaa = TRUE
+	force_autoaim = TRUE
 	rmb_ranged = TRUE
 	releasedrain = 10
 	misscost = 8
@@ -663,7 +690,7 @@
 	blade_class = BCLASS_BLUNT
 	hitsound = "punch_hard"
 	chargetime = 0
-	penfactor = 10
+	penfactor = PEN_NONE
 	swingdelay = 0
 	item_d_type = "blunt"
 
@@ -675,7 +702,7 @@
 	blade_class = BCLASS_CUT
 	hitsound = "smallslash"
 	chargetime = 0
-	penfactor = 0
+	penfactor = PEN_NONE
 	swingdelay = 3
 	miss_text = "slash the air"
 	item_d_type = "slash"
@@ -688,7 +715,7 @@
 	blade_class = BCLASS_CUT
 	hitsound = "smallslash"
 	chargetime = 0
-	penfactor = 0
+	penfactor = PEN_NONE
 	swingdelay = 3
 	item_d_type = "stab"
 
@@ -701,7 +728,7 @@
 	blade_class = BCLASS_CUT
 	hitsound = list("genchop", "genslash")
 	chargetime = 0
-	penfactor = 0
+	penfactor = PEN_NONE
 	swingdelay = 3
 	item_d_type = "slash"
 
@@ -713,7 +740,7 @@
 	blade_class = BCLASS_CUT
 	hitsound = list("genthrust", "genstab")
 	chargetime = 0
-	penfactor = 0
+	penfactor = PEN_NONE
 	swingdelay = 3
 	item_d_type = "stab"
 
@@ -741,7 +768,7 @@
 	animname = "strike"
 	hitsound = list('sound/combat/hits/blunt/daze_hit.ogg')
 	chargetime = 0
-	penfactor = BLUNT_DEFAULT_PENFACTOR
+	penfactor = PEN_NONE
 	swingdelay = 6
 	damfactor = 1
 	item_d_type = "blunt"

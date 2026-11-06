@@ -32,9 +32,9 @@
 	wrists = /obj/item/clothing/wrists/roguetown/bracers/cloth
 	backr = /obj/item/storage/backpack/rogue/satchel
 
-/datum/advclass/preacher/adherent // Otavan Spy. Gets blood magic, silver cross and a dagger!. Still not really geared for combat. 
+/datum/advclass/preacher/adherent // Otavan Spy. Gets a silver cross and basic blood magic. Still not really geared for combat. 
 	name = "Adherent"
-	tutorial = "Trained in the cold mountains of Holy Otava, you were sent here to gain trust and keep watch over these hallowed lands, The locals admire you for your miracle-work, and beautiful silver ornaments... They need not know where from it all really comes."
+	tutorial = "Trained in the cold mountains of Blessed Otava, you were sent here to gain trust and keep watch over these hallowed lands, The locals admire you for your miracle-work, and beautiful silver ornaments... They need not know where from it all really comes."
 	outfit = /datum/outfit/job/roguetown/preacher/adherent
 		neck = /obj/item/clothing/neck/roguetown/psicross/silver
 		belt = /obj/item/storage/belt/rogue/leather
@@ -43,8 +43,8 @@
 		backpack_contents = list(obj/item/roguekey/psychurch = 1, /obj/item/needle/thorn = 1, /obj/item/book/rogue/bibble/psy = 1, /obj/item/rogueweapon/huntingknife/idagger/silver/psydagger = 1, /obj/item/sheath)
 	subclass_languages = list(/datum/language/otavan)
 	subclass_stats = list(
-		STATKEY_WIL = 2
-		STATKEY_CON = 2
+		STATKEY_WIL = 1
+		STATKEY_CON = 1
 	)	
 	subclass_skills = list(
 		/datum/skills/athletics = SKILL_LEVEL_JOURNEYMAN,
@@ -81,6 +81,6 @@ switch(weapon_choice)
 		belt = /obj/item/storage/belt/rogue/leather
 		beltl = /obj/item/flashlight/flare/torch/lantern
 		beltr = /obj/item/storage/belt/rogue/pouch/coins/mid
-		backpack_contents = list(/obj/item/reagent_containers/glass/bottle/rogue/healthpot = 1, /obj/item/reagent_containers/food/snacks/rogue/meat/salami = 1)
+		backpack_contents = list(obj/item/roguekey/psychurch = 1, /obj/item/needle/thorn = 1, /obj/item/book/rogue/bibble/psy = 1, /obj/item/reagent_containers/glass/bottle/rogue/healthpot = 1, /obj/item/reagent_containers/food/snacks/rogue/meat/salami = 1)
 
 	

@@ -49,6 +49,7 @@
 		/obj/item/cooking/platter = 2,
 		/obj/item/reagent_containers/glass/bowl = 2,
 		/obj/item/reagent_containers/glass/cup/wooden = 2,
+		/obj/item/natural/bundle/stick = 1
 	)
 	lootcount = 2
 	loot = list(
@@ -79,11 +80,11 @@
 	desc = "You should not be seeing this. 4 counts of random ore. ranging from coal to silver."
 	lootcount = 4
 	loot = list(
-		/obj/item/rogueore/coal = 10
-		/obj/item/rogueore/tin = 7
-		/obj/item/rogueore/copper = 7
-		/obj/item/rogueore/cinnabar = 5
-		/obj/item/rogueore/iron = 5
-		/obj/item/rogueore/silver = 2
+		/obj/item/rogueore/coal = 10,
+		/obj/item/rogueore/tin = 7,
+		/obj/item/rogueore/copper = 7,
+		/obj/item/rogueore/cinnabar = 5,
+		/obj/item/rogueore/iron = 5,
+		/obj/item/rogueore/silver = 2,
 		/obj/item/rogueore/gold = 2
 	)

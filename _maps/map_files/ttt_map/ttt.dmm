@@ -419,6 +419,13 @@
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"aqE" = (
+/obj/structure/roguemachine/mail{
+	mailtag = "Throne Room";
+	ournum = 12
+	},
+/turf/open/floor/rogue/wood,
+/area/rogue)
 "aqL" = (
 /obj/structure/fluff/railing/border{
 	dir = 10
@@ -605,6 +612,12 @@
 	pixel_x = 10
 	},
 /turf/open/floor/rogue/carpet,
+/area/rogue)
+"aww" = (
+/obj/machinery/light/rogue/campfire/fireplace{
+	pixel_y = 32
+	},
+/turf/open/floor/rogue/tile/tilerg,
 /area/rogue)
 "awz" = (
 /obj/structure/fluff/railing/border{
@@ -960,6 +973,19 @@
 	},
 /turf/open/floor/rogue/blocks/platform,
 /area/rogue)
+"aFs" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/turf/open/floor/rogue/tile/masonic/inverted,
+/area/rogue)
 "aFy" = (
 /obj/structure/fluff/statue/femalestatue1{
 	pixel_x = -34;
@@ -1302,6 +1328,17 @@
 	},
 /turf/open/floor/rogue/wood,
 /area/rogue)
+"aUC" = (
+/obj/structure/bed/rogue/inn{
+	dir = 1
+	},
+/obj/item/bedsheet/rogue/pelt{
+	dir = 1;
+	pixel_x = -4
+	},
+/obj/machinery/light/rogue/candle/l,
+/turf/open/floor/carpet/inn_colored/green,
+/area/rogue)
 "aUF" = (
 /obj/structure/chair/bench{
 	dir = 8
@@ -1387,6 +1424,10 @@
 "aWm" = (
 /obj/structure/fluff/headstake,
 /turf/open/floor/rogue/grassred,
+/area/rogue)
+"aWs" = (
+/obj/item/rogueweapon/flail/sflail/psyflail/old,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "aWA" = (
 /obj/structure/bars/grille{
@@ -1733,6 +1774,10 @@
 /area/rogue)
 "bgf" = (
 /turf/open/floor/rogue/ruinedwood,
+/area/rogue)
+"bgH" = (
+/obj/structure/bars/shop,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "bgN" = (
 /obj/structure/fluff/railing/border,
@@ -2153,6 +2198,22 @@
 	},
 /turf/open/floor/rogue/churchmarble,
 /area/rogue)
+"bvb" = (
+/obj/structure/closet/crate/chest,
+/obj/item/clothing/cloak/cape/guard,
+/obj/item/clothing/cloak/cape/guard,
+/obj/item/clothing/cloak/stabard/guard,
+/obj/item/clothing/cloak/stabard/guard,
+/obj/item/clothing/cloak/stabard/guardhood,
+/obj/item/clothing/cloak/stabard/guardhood,
+/obj/item/clothing/cloak/stabard/surcoat/guard,
+/obj/item/clothing/cloak/stabard/surcoat/guard,
+/obj/item/clothing/cloak/tabard/knight/guard,
+/obj/item/clothing/cloak/tabard/knight/guard,
+/obj/item/clothing/cloak/tabard/retinue,
+/obj/item/clothing/cloak/tabard/retinue,
+/turf/open/floor/rogue/hexstone,
+/area/rogue)
 "bvf" = (
 /obj/structure/table/wood,
 /obj/structure/bars/shop,
@@ -2444,6 +2505,23 @@
 	pixel_y = 7
 	},
 /turf/open/floor/rogue/cobblerock,
+/area/rogue)
+"bFL" = (
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/obj/effect/decal/edge{
+	color = "#3f3f3f";
+	dir = 8;
+	layer = 2.9
+	},
+/obj/effect/decal/edge{
+	color = "#3f3f3f";
+	dir = 4;
+	layer = 2.9
+	},
+/turf/open/floor/rogue/tile/tilerg,
 /area/rogue)
 "bGw" = (
 /obj/structure/fluff/railing/border{
@@ -2974,6 +3052,29 @@
 /obj/structure/flora/roguegrass,
 /turf/open/floor/rogue/grass,
 /area/rogue)
+"bYN" = (
+/obj/structure/toilet{
+	pixel_y = 14
+	},
+/obj/machinery/light/rogue/candle/blue,
+/obj/structure/rack/rogue/shelf{
+	pixel_y = 0;
+	pixel_x = 32
+	},
+/obj/item/natural/cloth{
+	pixel_x = 25;
+	pixel_y = 6
+	},
+/obj/item/natural/cloth{
+	pixel_x = 32;
+	pixel_y = 6
+	},
+/obj/item/natural/cloth{
+	pixel_x = 39;
+	pixel_y = 6
+	},
+/turf/open/floor/rogue/blocks/green,
+/area/rogue)
 "bZv" = (
 /obj/structure/stairs/stone{
 	dir = 1
@@ -3037,6 +3138,15 @@
 	dir = 6
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"caG" = (
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/turf/open/floor/rogue/tile/masonic{
+	dir = 8
+	},
 /area/rogue)
 "cbb" = (
 /obj/structure/fluff/railing/wood{
@@ -3402,6 +3512,10 @@
 "ctA" = (
 /obj/structure/fluff/railing/wood,
 /turf/open/floor/rogue/ruinedwood/spiral,
+/area/rogue)
+"ctE" = (
+/obj/item/clothing/gloves/roguetown/leather/black,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "ctG" = (
 /obj/effect/decal/cobbleedge{
@@ -4523,6 +4637,16 @@
 	},
 /turf/open/floor/rogue/hexstone,
 /area/rogue)
+"dgq" = (
+/obj/structure/mirror/fancy{
+	pixel_y = -32
+	},
+/obj/structure/closet/crate/drawer/inn{
+	pixel_y = -16;
+	density = 0
+	},
+/turf/open/floor/carpet/inn_colored/green,
+/area/rogue)
 "dgv" = (
 /obj/effect/decal/cleanable/blood/drip{
 	dir = 8;
@@ -4694,6 +4818,12 @@
 	dir = 4
 	},
 /turf/open/floor/rogue/ruinedwood/chevron,
+/area/rogue)
+"dos" = (
+/obj/machinery/light/rogue/candle{
+	pixel_y = -32
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone_clear,
 /area/rogue)
 "doz" = (
 /obj/structure/roguewindow/stained/silver{
@@ -5616,12 +5746,20 @@
 	},
 /turf/open/water/bath,
 /area/rogue)
+"dUH" = (
+/obj/item/rogueweapon/halberd/psyhalberd,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "dUK" = (
 /obj/structure/stairs/stone{
 	dir = 4
 	},
 /obj/structure/fluff/railing/border,
 /turf/open/floor/rogue/tile/bfloorz,
+/area/rogue)
+"dUL" = (
+/obj/item/rogueweapon/sword/long/oldpsysword,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "dUY" = (
 /turf/closed/wall/mineral/rogue/roofwall/center,
@@ -5970,6 +6108,10 @@
 	},
 /turf/closed,
 /area/rogue)
+"ejf" = (
+/obj/item/clothing/mask/rogue/facemask/psydonmask,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "ejq" = (
 /obj/structure/closet/crate/roguecloset,
 /obj/item/rogueweapon/hammer/iron,
@@ -6092,6 +6234,9 @@
 "eom" = (
 /obj/structure/fluff/railing/border/west,
 /turf/open/floor/rogue/blocks,
+/area/rogue)
+"eou" = (
+/turf/open/floor/carpet/inn_colored/green,
 /area/rogue)
 "eov" = (
 /obj/machinery/light/rogue/firebowl/church{
@@ -6297,6 +6442,10 @@
 	dir = 4
 	},
 /turf/open/floor/rogue/church,
+/area/rogue)
+"euN" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/psydonbarbute,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "euU" = (
 /obj/machinery/light/rogue/firebowl/church{
@@ -6835,6 +6984,10 @@
 "eNk" = (
 /obj/structure/table/wood/large_table/north,
 /turf/open/floor/rogue/ruinedwood,
+/area/rogue)
+"eNr" = (
+/obj/item/rogueweapon/woodstaff/quarterstaff/psy,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "eNE" = (
 /obj/structure/bars/passage,
@@ -7438,6 +7591,21 @@
 	},
 /turf/open/floor/carpet/royalblack,
 /area/rogue)
+"flb" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/mace/goden/steel{
+	pixel_x = -10;
+	pixel_y = -21
+	},
+/obj/item/rogueweapon/mace/goden/steel{
+	pixel_y = -11;
+	pixel_x = -26
+	},
+/obj/item/rogueweapon/halberd{
+	pixel_y = -14
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "flf" = (
 /obj/effect/decal/cleanable/dirt/cobweb,
 /turf/open/floor/rogue/concrete,
@@ -7900,6 +8068,10 @@
 	},
 /turf/open/floor/rogue/ruinedwood,
 /area/rogue)
+"fxR" = (
+/obj/structure/table/wood/poor/alt_alt,
+/turf/open/floor/carpet/inn_colored/green,
+/area/rogue)
 "fyG" = (
 /obj/structure/roguewindow{
 	opacity = 1
@@ -8252,6 +8424,10 @@
 "fKk" = (
 /turf/open/floor/rogue/dirt/nospawn,
 /area/rogue)
+"fKm" = (
+/obj/structure/stairs/stone,
+/turf/open/floor/rogue/blocks/flipped,
+/area/rogue)
 "fKr" = (
 /obj/structure/guillotine,
 /obj/effect/decal/cleanable/blood/old,
@@ -8346,6 +8522,12 @@
 	name = "Shrine of Necra"
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"fOT" = (
+/obj/structure/roguemachine/atm{
+	location_tag = "Throne Room"
+	},
+/turf/open/floor/rogue/wood,
 /area/rogue)
 "fOW" = (
 /obj/structure/stairs{
@@ -8618,6 +8800,10 @@
 	},
 /turf/open/floor/rogue/cobble/mossy,
 /area/rogue)
+"fZS" = (
+/obj/structure/table/wood/large_table/north_west,
+/turf/open/floor/rogue/cobble,
+/area/rogue)
 "gac" = (
 /obj/effect/decal/cobbleedge{
 	dir = 1;
@@ -8762,6 +8948,18 @@
 	},
 /turf/open/floor/rogue/churchmarble,
 /area/rogue)
+"gds" = (
+/obj/effect/decal/edge{
+	color = "#3f3f3f";
+	dir = 8
+	},
+/obj/effect/decal/edge{
+	color = "#3f3f3f";
+	dir = 4;
+	layer = 2.9
+	},
+/turf/open/floor/rogue/tile/tilerg,
+/area/rogue)
 "gdt" = (
 /obj/structure/fluff/railing/border/west,
 /turf/open/floor/rogue/metal/barograte,
@@ -8772,6 +8970,10 @@
 /obj/item/natural/feather,
 /obj/structure/fluff/wallclock,
 /turf/open/floor/rogue/carpet,
+/area/rogue)
+"gen" = (
+/obj/machinery/light/rogue/candle/r,
+/turf/open/floor/carpet/red,
 /area/rogue)
 "gew" = (
 /obj/structure/fluff/railing/border,
@@ -9194,6 +9396,10 @@
 	},
 /turf/open/floor/rogue/tile/tilerg,
 /area/rogue)
+"grg" = (
+/obj/item/rogueweapon/stoneaxe/battle/psyaxe/old,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "grk" = (
 /obj/structure/fluff/railing/border{
 	dir = 6
@@ -9479,6 +9685,18 @@
 	},
 /turf/open/floor/rogue/rooftop/green,
 /area/rogue)
+"gAC" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/turf/open/floor/rogue/tile/masonic{
+	dir = 8
+	},
+/area/rogue)
 "gAK" = (
 /obj/effect/decal/cobble/mossy{
 	dir = 10;
@@ -9548,6 +9766,10 @@
 	dir = 1
 	},
 /turf/open/floor/rogue/rooftop,
+/area/rogue)
+"gDB" = (
+/obj/structure/spider/stickyweb,
+/turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue)
 "gDD" = (
 /obj/structure/rack/rogue,
@@ -10071,6 +10293,10 @@
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"gVc" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/psybucket,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "gVk" = (
 /obj/structure/fluff/walldeco/church/line{
 	dir = 4
@@ -10236,6 +10462,12 @@
 	dir = 4
 	},
 /turf/open/floor/rogue/tile/bfloorz,
+/area/rogue)
+"haL" = (
+/obj/structure/chair/wood/rogue{
+	dir = 4
+	},
+/turf/open/floor/carpet/inn_colored/green,
 /area/rogue)
 "haN" = (
 /obj/machinery/light/rogue/hearth,
@@ -10620,6 +10852,10 @@
 	pixel_y = 26
 	},
 /turf/open/floor/rogue/blocks,
+/area/rogue)
+"hoF" = (
+/obj/item/rogueweapon/shield/wood,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "hoM" = (
 /obj/structure/fluff/walldeco/church/line{
@@ -11547,6 +11783,10 @@
 	},
 /turf/open/floor/rogue/churchbrick,
 /area/rogue)
+"hXC" = (
+/obj/item/clothing/mask/rogue/sack/psy,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "hXN" = (
 /obj/structure/bed/rogue/inn/wool,
 /obj/item/bedsheet/rogue/cloth,
@@ -11817,6 +12057,15 @@
 "ifv" = (
 /obj/structure/stairs/ccwdown,
 /turf/open/transparent/openspace,
+/area/rogue)
+"ifx" = (
+/obj/structure/fluff/walldeco/alarm{
+	pixel_y = 0;
+	pixel_x = 32
+	},
+/obj/structure/mineral_door/wood/donjon,
+/obj/structure/bars/passage/steel,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "ifA" = (
 /obj/effect/decal/mossy{
@@ -12142,6 +12391,13 @@
 	dir = 8
 	},
 /turf/open/floor/rogue/hexstone,
+/area/rogue)
+"inZ" = (
+/obj/structure/mirror/fancy,
+/obj/structure/closet/crate/drawer/inn{
+	density = 0
+	},
+/turf/open/floor/carpet/inn_colored/blue2,
 /area/rogue)
 "ioi" = (
 /obj/structure/fluff/railing/border{
@@ -12775,6 +13031,10 @@
 /obj/structure/table/vtable/v2,
 /turf/open/floor/carpet/royalblack,
 /area/rogue)
+"iMG" = (
+/obj/item/clothing/suit/roguetown/armor/plate/half/fencer/psydon,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "iMI" = (
 /turf/closed/wall/mineral/rogue/roofwall/outercorner{
 	dir = 1;
@@ -12886,6 +13146,18 @@
 /area/rogue)
 "iQp" = (
 /turf/closed/wall/mineral/rogue/pipe/corners/eight,
+/area/rogue)
+"iQr" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/mace/steel/morningstar,
+/obj/item/rogueweapon/mace/steel{
+	pixel_y = -6;
+	pixel_x = 2
+	},
+/obj/item/rogueweapon/mace/steel{
+	pixel_y = 5
+	},
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "iQE" = (
 /obj/structure/roguemachine/atm{
@@ -13117,6 +13389,11 @@
 "iVo" = (
 /obj/item/rogueweapon/pick/militia,
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"iVM" = (
+/obj/structure/bookcase/random,
+/obj/effect/decal/cleanable/dirt/cobweb,
+/turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue)
 "iWj" = (
 /obj/machinery/light/rogue/firebowl/standing/blue{
@@ -14723,6 +15000,17 @@
 /obj/item/paper,
 /turf/open/transparent/openspace,
 /area/rogue)
+"kiO" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/spear/lance{
+	pixel_y = -8
+	},
+/obj/item/rogueweapon/spear/lance{
+	pixel_y = -17;
+	pixel_x = -7
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "kiT" = (
 /obj/structure/closet/crate/chest/neu_fancy,
 /obj/item/roguegem/blue,
@@ -15027,6 +15315,17 @@
 	dir = 6
 	},
 /turf/open/floor/rogue/ruinedwood/chevron,
+/area/rogue)
+"kuw" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/stoneaxe/battle{
+	pixel_x = 4;
+	pixel_y = -7
+	},
+/obj/item/rogueweapon/stoneaxe/battle{
+	pixel_x = -5
+	},
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "kuY" = (
 /obj/effect/decal/edge{
@@ -15475,6 +15774,19 @@
 "kJU" = (
 /turf/open/floor/rogue/tile/bath,
 /area/rogue)
+"kKt" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/spear/partizan{
+	pixel_x = -9;
+	pixel_y = -21
+	},
+/obj/item/rogueweapon/spear/partizan,
+/obj/item/rogueweapon/halberd/glaive{
+	pixel_y = -10;
+	pixel_x = -23
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "kKz" = (
 /obj/structure/roguewindow,
 /obj/structure/fluff/littlebanners{
@@ -15510,6 +15822,10 @@
 	dir = 8
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"kLy" = (
+/obj/machinery/light/rogue/candle,
+/turf/open/floor/rogue/ruinedwood/herringbone_clear,
 /area/rogue)
 "kLK" = (
 /obj/structure/fluff/railing/wood{
@@ -15794,6 +16110,10 @@
 	},
 /turf/open/floor/rogue/ruinedwood/herringbone_clear,
 /area/rogue)
+"kXb" = (
+/obj/structure/table/wood/poor/alt_alt,
+/turf/open/floor/carpet/inn_colored/blue2,
+/area/rogue)
 "kXo" = (
 /obj/structure/fluff/railing/border{
 	pixel_y = 25
@@ -15944,6 +16264,10 @@
 "lcF" = (
 /obj/item/clothing/suit/roguetown/armor/plate/full/fluted,
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"ldy" = (
+/turf/closed,
+/turf/closed/mineral/rogue,
 /area/rogue)
 "ldU" = (
 /obj/structure/flora/roguegrass/bush,
@@ -16139,6 +16463,12 @@
 	},
 /turf/open/floor/rogue/woodturned,
 /area/rogue)
+"ljo" = (
+/obj/structure/roguemachine/scomm/r{
+	scom_tag = "Keep - Court"
+	},
+/turf/open/floor/rogue/wood,
+/area/rogue)
 "ljy" = (
 /obj/structure/mirror,
 /obj/item/roguebin/water{
@@ -16321,6 +16651,10 @@
 "lnS" = (
 /obj/structure/flora/newtree,
 /turf/open/floor/rogue/grass,
+/area/rogue)
+"lob" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/knight/psy/greatplume,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "log" = (
 /obj/effect/decal/cobbleedge{
@@ -16857,6 +17191,10 @@
 	redstone_id = "gatemanor4";
 	name = "Manor Gate"
 	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"lEE" = (
+/obj/item/rogueweapon/mace/cudgel/psy/old,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "lFa" = (
@@ -17482,6 +17820,10 @@
 	},
 /turf/open/floor/rogue/tile/bfloorz,
 /area/rogue)
+"mcs" = (
+/obj/item/rogueweapon/shield/iron,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "mct" = (
 /obj/structure/fluff/walldeco/psybanner/red{
 	pixel_y = 32
@@ -17848,6 +18190,12 @@
 	},
 /turf/open/floor/rogue/ruinedwood/chevron,
 /area/rogue)
+"mqX" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/floor/rogue/tile/masonic/inverted,
+/area/rogue)
 "mrl" = (
 /obj/structure/bookcase/random/archive,
 /turf/open/floor/carpet/stellar,
@@ -17929,6 +18277,10 @@
 	},
 /turf/open/floor/rogue/grassred,
 /area/rogue)
+"muw" = (
+/obj/structure/table/wood/large_table/north_east,
+/turf/open/floor/rogue/cobble,
+/area/rogue)
 "muB" = (
 /obj/structure/fluff/walldeco/church/line{
 	dir = 4
@@ -17939,6 +18291,14 @@
 /turf/open/floor/rogue/tile/masonic{
 	dir = 8
 	},
+/area/rogue)
+"muU" = (
+/obj/structure/table/wood/map/three,
+/obj/item/candle/candlestick/gold/lit{
+	pixel_x = 2;
+	pixel_y = 17
+	},
+/turf/open/floor/rogue/carpet/lord/right,
 /area/rogue)
 "muX" = (
 /obj/structure/stairs/stone{
@@ -18179,6 +18539,10 @@
 	},
 /turf/open/floor/rogue/tile/tilerg,
 /area/rogue)
+"mEA" = (
+/obj/item/clothing/wrists/roguetown/bracers/leather,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "mEY" = (
 /obj/structure/mirror,
 /obj/item/roguebin/water{
@@ -18267,6 +18631,17 @@
 	},
 /turf/open/floor/rogue/ruinedwood,
 /area/rogue)
+"mHp" = (
+/obj/structure/table/wood/map/six,
+/obj/item/inqarticles/tallowpot{
+	pixel_x = -15;
+	pixel_y = 5
+	},
+/obj/item/reagent_containers/food/snacks/tallow/soft{
+	pixel_y = 5
+	},
+/turf/open/floor/rogue/carpet/lord/right,
+/area/rogue)
 "mHE" = (
 /obj/structure/chair/bench/couchablack/r,
 /turf/open/floor/rogue/concrete,
@@ -18320,17 +18695,6 @@
 	pixel_y = 12
 	},
 /turf/open/floor/rogue/woodturned,
-/area/rogue)
-"mJW" = (
-/obj/structure/rack/rogue,
-/obj/item/rogueweapon/shield/iron/citywatch{
-	pixel_x = -6
-	},
-/obj/item/rogueweapon/shield/iron/citywatch{
-	pixel_x = 7
-	},
-/obj/item/rogueweapon/shield/iron/citywatch,
-/turf/open/floor/rogue/metal/barograte,
 /area/rogue)
 "mKd" = (
 /obj/machinery/light/rogue/campfire/fireplace{
@@ -19144,14 +19508,6 @@
 	},
 /turf/open/floor/rogue/tile/tilerg,
 /area/rogue)
-"nhQ" = (
-/obj/structure/rack/rogue,
-/obj/item/clothing/wrists/roguetown/bracers/citywatch,
-/obj/item/clothing/wrists/roguetown/bracers/citywatch,
-/obj/item/clothing/wrists/roguetown/bracers/citywatch,
-/obj/item/clothing/wrists/roguetown/bracers/citywatch,
-/turf/open/floor/rogue/metal/barograte,
-/area/rogue)
 "nit" = (
 /obj/structure/fluff/railing/border,
 /obj/structure/closet/crate/chest/wicker,
@@ -19653,6 +20009,31 @@
 	},
 /turf/open/floor/rogue/cobble,
 /area/rogue)
+"nAd" = (
+/obj/structure/toilet{
+	pixel_y = -2
+	},
+/obj/structure/rack/rogue/shelf{
+	pixel_y = 0;
+	pixel_x = 32
+	},
+/obj/item/natural/cloth{
+	pixel_x = 25;
+	pixel_y = 6
+	},
+/obj/item/natural/cloth{
+	pixel_x = 32;
+	pixel_y = 6
+	},
+/obj/item/natural/cloth{
+	pixel_x = 39;
+	pixel_y = 6
+	},
+/obj/machinery/light/rogue/candle/blue{
+	pixel_y = -32
+	},
+/turf/open/floor/rogue/blocks/green,
+/area/rogue)
 "nAh" = (
 /obj/structure/rack/rogue/shelf/biggest,
 /obj/item/quiver/sling/iron,
@@ -19788,6 +20169,10 @@
 "nEU" = (
 /obj/structure/table/optable,
 /turf/open/floor/rogue/blocks/newstone,
+/area/rogue)
+"nFj" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/psysallet,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "nFB" = (
 /obj/machinery/light/rogue/firebowl/standing/green{
@@ -20118,6 +20503,10 @@
 	dir = 1
 	},
 /area/rogue)
+"nSh" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/knight/psy,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "nSz" = (
 /obj/structure/flora/roguegrass/bush,
 /obj/structure/fluff/railing/border{
@@ -20331,6 +20720,12 @@
 	},
 /turf/open/floor/rogue/ruinedwood/herringbone,
 /area/rogue)
+"nZo" = (
+/obj/structure/chair/wood/rogue{
+	dir = 4
+	},
+/turf/open/floor/carpet/inn_colored/blue2,
+/area/rogue)
 "nZr" = (
 /obj/structure/fluff/psycross/copper{
 	pixel_y = 27
@@ -20414,6 +20809,12 @@
 /area/rogue)
 "obJ" = (
 /obj/item/clothing/gloves/roguetown/plate/iron,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"obO" = (
+/obj/structure/stairs/fancy{
+	dir = 1
+	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "obV" = (
@@ -20619,6 +21020,12 @@
 /obj/structure/bookcase/random/religion,
 /turf/open/floor/rogue/tile,
 /area/rogue)
+"okr" = (
+/obj/structure/mineral_door/wood/deadbolt{
+	dir = 8
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "okA" = (
 /obj/structure/table/wood/large_table/middle_west,
 /obj/item/reagent_containers/food/snacks/rogue/bread,
@@ -20772,6 +21179,12 @@
 "osA" = (
 /obj/structure/fluff/statue/knight,
 /turf/open/floor/rogue/rooftop/green/north,
+/area/rogue)
+"osL" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 8
+	},
+/turf/open/floor/rogue/hexstone,
 /area/rogue)
 "osO" = (
 /obj/machinery/light/rogue/campfire/fireplace{
@@ -21012,6 +21425,10 @@
 	pixel_y = -7
 	},
 /turf/open/floor/rogue/tile/bfloorz,
+/area/rogue)
+"oDN" = (
+/obj/machinery/light/roguestreet/orange/walllamp,
+/turf/open/floor/rogue/metal/barograte,
 /area/rogue)
 "oDP" = (
 /obj/structure/flora/roguegrass/bush/wall/tall,
@@ -21953,6 +22370,13 @@
 	},
 /turf/open/floor/rogue/churchrough,
 /area/rogue)
+"poI" = (
+/obj/item/roguebin/water,
+/obj/structure/mirror{
+	pixel_y = -32
+	},
+/turf/open/floor/rogue/blocks/green,
+/area/rogue)
 "poP" = (
 /obj/structure/ritualcircle/baotha,
 /turf/open/floor/rogue/hexstone,
@@ -22211,6 +22635,15 @@
 /obj/structure/fluff/statue/gargoyle,
 /turf/open/floor/rogue/metal/barograte,
 /area/rogue)
+"pzc" = (
+/obj/structure/fluff/statue/knightalt{
+	pixel_y = 27
+	},
+/obj/structure/stairs/stone{
+	dir = 1
+	},
+/turf/open/floor/rogue/metal/barograte,
+/area/rogue)
 "pzp" = (
 /obj/structure/fluff/statue/knightalt{
 	pixel_y = 9
@@ -22455,6 +22888,9 @@
 "pHO" = (
 /obj/structure/closet/crate/drawer/drawer1,
 /turf/open/floor/carpet/red,
+/area/rogue)
+"pId" = (
+/turf/open/floor/rogue/blocks/green,
 /area/rogue)
 "pIp" = (
 /obj/structure/fluff/railing/border{
@@ -23083,6 +23519,25 @@
 	pixel_y = 19
 	},
 /turf/open/floor/rogue/blocks,
+/area/rogue)
+"qeK" = (
+/obj/structure/closet/crate/roguecloset/inn,
+/obj/item/reagent_containers/glass/bowl/bronze,
+/obj/item/reagent_containers/glass/bowl/bronze,
+/obj/item/reagent_containers/glass/bowl/bronze,
+/obj/item/cooking/platter/bronze,
+/obj/item/cooking/platter/bronze,
+/obj/item/cooking/platter/bronze,
+/obj/item/reagent_containers/glass/cup/bronzegob,
+/obj/item/reagent_containers/glass/cup/bronzegob,
+/obj/item/reagent_containers/glass/cup/bronzegob,
+/obj/item/kitchen/fork/tin,
+/obj/item/kitchen/fork/tin,
+/obj/item/kitchen/fork/tin,
+/obj/item/kitchen/spoon/tin,
+/obj/item/kitchen/spoon/tin,
+/obj/item/kitchen/spoon/tin,
+/turf/open/floor/rogue/cobble,
 /area/rogue)
 "qfi" = (
 /obj/structure/fluff/railing/border{
@@ -24124,6 +24579,10 @@
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"qSq" = (
+/obj/item/rogueweapon/spear/psyspear/old,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "qSJ" = (
 /obj/structure/table/wood/large_table/north,
 /obj/item/candle/candlestick/gold/lit{
@@ -24298,6 +24757,15 @@
 	lockid = "gobbo"
 	},
 /turf/closed,
+/area/rogue)
+"qYm" = (
+/obj/structure/table/wood/map/five,
+/obj/item/reagent_containers/glass/cup/golden/psydon{
+	pixel_x = -11;
+	pixel_y = 9;
+	name = "Royal chalice"
+	},
+/turf/open/floor/rogue/carpet/lord/center,
 /area/rogue)
 "qYr" = (
 /obj/structure/fluff/railing/border{
@@ -24897,6 +25365,11 @@
 	},
 /turf/open/floor/rogue/grassred,
 /area/rogue)
+"rqe" = (
+/turf/closed/wall/mineral/rogue/stonebrick{
+	density = 0
+	},
+/area/rogue)
 "rqr" = (
 /obj/effect/decal/carpet/kover_darkred{
 	pixel_x = 17;
@@ -24921,15 +25394,6 @@
 /area/rogue)
 "rrC" = (
 /obj/structure/rack/rogue,
-/obj/item/clothing/head/roguetown/helmet/kettle/citywatch,
-/obj/item/clothing/head/roguetown/helmet/kettle/citywatch{
-	pixel_x = -10;
-	pixel_y = -4
-	},
-/obj/item/clothing/head/roguetown/helmet/kettle/citywatch{
-	pixel_x = 6;
-	pixel_y = -4
-	},
 /turf/open/floor/rogue/metal/barograte,
 /area/rogue)
 "rrZ" = (
@@ -24952,6 +25416,19 @@
 /turf/closed/wall/mineral/rogue/decostone/center{
 	max_integrity = 5500
 	},
+/area/rogue)
+"rsG" = (
+/obj/structure/bed/rogue/inn{
+	pixel_y = 14;
+	dir = 8
+	},
+/obj/item/bedsheet/rogue/pelt{
+	dir = 1;
+	pixel_x = -4;
+	pixel_y = 14
+	},
+/obj/machinery/light/rogue/candle/l,
+/turf/open/floor/carpet/inn_colored/blue2,
 /area/rogue)
 "rsI" = (
 /obj/effect/decal/mossy{
@@ -25387,6 +25864,10 @@
 /obj/structure/rack/rogue/shelf,
 /turf/open/floor/rogue/blocks/newstone,
 /area/rogue)
+"rGb" = (
+/obj/item/rogueweapon/sword/short/psy,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "rGI" = (
 /turf/closed/wall/mineral/rogue/decostone/center,
 /area/rogue)
@@ -25555,6 +26036,19 @@
 /obj/structure/table/wood/large_table/south_east,
 /turf/open/floor/carpet/inn,
 /area/rogue)
+"rNQ" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/mace/warhammer/steel{
+	pixel_y = -7;
+	pixel_x = 3
+	},
+/obj/item/rogueweapon/mace/warhammer/steel,
+/obj/item/rogueweapon/pick/militia/steel{
+	pixel_x = -8;
+	pixel_y = 2
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "rOh" = (
 /obj/structure/stairs/stone{
 	dir = 4
@@ -25599,6 +26093,12 @@
 	dir = 1
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"rPf" = (
+/obj/structure/stairs/fancy{
+	dir = 1
+	},
+/turf/open/floor/rogue/cobble,
 /area/rogue)
 "rPj" = (
 /obj/structure/fluff/walldeco/church/line{
@@ -25647,6 +26147,20 @@
 /obj/structure/mineral_door/wood/donjon{
 	name = "Monastery of the Ten";
 	lockid = "church"
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"rRz" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/shield/tower/metal,
+/obj/item/rogueweapon/shield/tower/metal,
+/obj/item/rogueweapon/shield/buckler{
+	pixel_x = 3;
+	pixel_y = 4
+	},
+/obj/item/rogueweapon/shield/buckler{
+	pixel_x = -5;
+	pixel_y = -5
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
@@ -26360,6 +26874,14 @@
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"sqH" = (
+/obj/structure/table/wood/poor,
+/obj/item/candle/skull/lit{
+	pixel_y = 7
+	},
+/obj/structure/fluff/walldeco/bigpainting,
+/turf/open/floor/carpet/red,
+/area/rogue)
 "srh" = (
 /obj/structure/closet/crate/chest{
 	locked = 1;
@@ -26708,6 +27230,20 @@
 /area/rogue)
 "sAm" = (
 /turf/open/floor/rogue/blocks/stonered/tiny,
+/area/rogue)
+"sAY" = (
+/obj/structure/mannequin/male{
+	density = 0
+	},
+/obj/item/clothing/gloves/roguetown/plate,
+/obj/item/clothing/suit/roguetown/armor/plate/full,
+/obj/item/clothing/under/roguetown/platelegs,
+/obj/item/clothing/neck/roguetown/gorget/steel,
+/obj/item/clothing/mask/rogue/facemask/steel,
+/obj/item/clothing/head/roguetown/helmet/heavy/knight,
+/obj/item/clothing/cloak/cape/guard,
+/obj/item/clothing/shoes/roguetown/boots/armor,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "sBe" = (
 /obj/structure/fluff/statue/knightalt{
@@ -27134,6 +27670,10 @@
 	pixel_x = 4
 	},
 /turf/open/floor/rogue/carpet/lord/center,
+/area/rogue)
+"sTA" = (
+/obj/structure/mineral_door/bars/tough,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "sTB" = (
 /obj/structure/flora/ausbushes/ywflowers,
@@ -28066,6 +28606,10 @@
 /obj/structure/table/wood,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"tCy" = (
+/obj/item/clothing/suit/roguetown/armor/plate/half/fluted/ornate,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "tCE" = (
 /mob/living/simple_animal/hostile/retaliate/rogue/bigrat,
 /turf/open/floor/rogue/blocks/newstone/alt,
@@ -28314,6 +28858,12 @@
 /obj/structure/curtain/magenta,
 /turf/open/floor/carpet/inn,
 /area/rogue)
+"tNj" = (
+/obj/effect/decal/cleanable/dirt/cobweb{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/spiral,
+/area/rogue)
 "tNL" = (
 /obj/structure/mineral_door/wood{
 	icon_state = "woodhandlebr";
@@ -28442,6 +28992,15 @@
 	},
 /turf/open/floor/rogue/churchmarble,
 /area/rogue)
+"tSE" = (
+/obj/structure/fluff/statue/knightalt/r{
+	pixel_y = 27
+	},
+/obj/structure/stairs/stone{
+	dir = 1
+	},
+/turf/open/floor/rogue/metal/barograte,
+/area/rogue)
 "tSM" = (
 /obj/item/clothing/cloak/stabard/black,
 /turf/open/floor/rogue/concrete,
@@ -28514,6 +29073,11 @@
 	pixel_x = 9
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"tVV" = (
+/turf/closed/wall/mineral/rogue/pipe/corners{
+	dir = 4
+	},
 /area/rogue)
 "tVY" = (
 /obj/structure/mineral_door/wood/donjon{
@@ -29091,6 +29655,10 @@
 /obj/structure/fermentation_keg/water,
 /turf/open/floor/rogue/tile/bfloorz,
 /area/rogue)
+"uqh" = (
+/obj/machinery/light/rogue/candle/blue/r,
+/turf/open/floor/rogue/blocks/green,
+/area/rogue)
 "uql" = (
 /obj/structure/bookcase,
 /turf/open/floor/rogue/ruinedwood,
@@ -29164,6 +29732,15 @@
 /obj/structure/bed/rogue/inn/double,
 /obj/item/bedsheet/rogue/fabric_double,
 /turf/open/floor/rogue/churchrough,
+/area/rogue)
+"utx" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/clothing/suit/roguetown/armor/plate/half,
+/obj/item/clothing/suit/roguetown/armor/plate/half,
+/obj/item/clothing/suit/roguetown/armor/plate/half/fencer,
+/obj/item/clothing/neck/roguetown/chaincoif,
+/obj/item/clothing/neck/roguetown/chaincoif,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "uuC" = (
 /obj/structure/fluff/walldeco/church/line{
@@ -29293,6 +29870,10 @@
 /obj/structure/fluff/railing/fence,
 /turf/open/floor/rogue/grass,
 /area/rogue)
+"uzx" = (
+/obj/structure/closet/crate/roguecloset/inn,
+/turf/open/floor/rogue/ruinedwood/herringbone_clear,
+/area/rogue)
 "uzM" = (
 /obj/structure/closet/crate/chest,
 /obj/item/roguecoin/copper/pile,
@@ -29336,6 +29917,16 @@
 	},
 /obj/structure/flora/roguegrass,
 /turf/open/floor/rogue/dirt/road,
+/area/rogue)
+"uBe" = (
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/floor/rogue/tile/masonic,
 /area/rogue)
 "uBh" = (
 /obj/structure/fluff/canopy/side{
@@ -29791,6 +30382,10 @@
 	color = "#415e96"
 	},
 /turf/closed,
+/area/rogue)
+"uTo" = (
+/obj/structure/table/cooling,
+/turf/open/floor/rogue/cobble,
 /area/rogue)
 "uTv" = (
 /obj/structure/fluff/statue/knight/r,
@@ -30855,6 +31450,13 @@
 /obj/effect/decal/cleanable/blood/splatter/walls,
 /turf/closed/wall/mineral/rogue/decostone/long/east_west,
 /area/rogue)
+"vDn" = (
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/turf/open/floor/rogue/tile/masonic/inverted,
+/area/rogue)
 "vEz" = (
 /obj/effect/landmark/start/councillor{
 	dir = 4
@@ -30904,6 +31506,14 @@
 "vGI" = (
 /obj/structure/bookcase/random,
 /turf/open/floor/rogue/ruinedwood/chevron,
+/area/rogue)
+"vGN" = (
+/obj/structure/table/wood/map,
+/obj/item/candle/candlestick/gold/lit{
+	pixel_x = -3;
+	pixel_y = 17
+	},
+/turf/open/floor/rogue/carpet/lord/left,
 /area/rogue)
 "vHe" = (
 /obj/item/roguebin/water,
@@ -31012,6 +31622,13 @@
 	dir = 1
 	},
 /turf/open/floor/rogue/tile/harem1,
+/area/rogue)
+"vKQ" = (
+/obj/structure/bookcase/random,
+/obj/effect/decal/cleanable/dirt/cobweb{
+	dir = 1
+	},
+/turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue)
 "vKX" = (
 /obj/structure/fluff/walldeco/church/line{
@@ -31393,6 +32010,16 @@
 "vVA" = (
 /obj/item/roguebin/water,
 /turf/open/floor/rogue/herringbone,
+/area/rogue)
+"vVR" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/effect/decal/cobbleedge{
+	dir = 1;
+	icon_state = "borderfall"
+	},
+/turf/open/floor/rogue/tile/masonic,
 /area/rogue)
 "vWe" = (
 /obj/machinery/light/rogue/firebowl/church/off,
@@ -32110,6 +32737,11 @@
 	},
 /turf/open/floor/rogue/concrete,
 /area/rogue)
+"wzM" = (
+/obj/structure/bookcase/random,
+/obj/machinery/light/rogue/candle/r,
+/turf/open/floor/rogue/ruinedwood/spiral,
+/area/rogue)
 "wzO" = (
 /obj/structure/rack/rogue,
 /obj/item/rogueweapon/shield/wood,
@@ -32188,6 +32820,13 @@
 	pixel_y = -7
 	},
 /turf/open/floor/rogue/concrete,
+/area/rogue)
+"wBN" = (
+/obj/structure/bookcase/random,
+/obj/machinery/light/rogue/candle{
+	pixel_y = -32
+	},
+/turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue)
 "wBR" = (
 /obj/structure/chair/bench/church/smallbench{
@@ -32411,6 +33050,12 @@
 "wHH" = (
 /obj/structure/chair/bench/church,
 /turf/open/floor/carpet/red,
+/area/rogue)
+"wHL" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/floor/rogue/tile/masonic/inverted,
 /area/rogue)
 "wIl" = (
 /obj/structure/table/wood/long_table/right,
@@ -32834,6 +33479,27 @@
 /obj/item/candle/skull/lit,
 /turf/open/floor/rogue/ruinedwood,
 /area/rogue)
+"wXh" = (
+/obj/structure/table/wood/map/four,
+/obj/item/paper/scroll{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/item/paper/scroll{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/item/paper/scroll{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/item/paper/scroll{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/item/natural/feather,
+/turf/open/floor/rogue/carpet/lord/left,
+/area/rogue)
 "wXs" = (
 /obj/structure/fluff/statue/femalestatue1{
 	pixel_y = 23;
@@ -32970,6 +33636,13 @@
 /obj/structure/fluff/railing/border{
 	dir = 5
 	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"xck" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,
+/obj/item/clothing/suit/roguetown/armor/gambeson/heavy,
+/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "xcy" = (
@@ -34343,6 +35016,10 @@
 	dir = 4
 	},
 /area/rogue)
+"xVA" = (
+/obj/item/clothing/head/roguetown/helmet/heavy/psydonhelm,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "xVK" = (
 /obj/structure/table/wood,
 /obj/item/candle/candlestick/silver/lit{
@@ -34570,6 +35247,27 @@
 	},
 /turf/open/transparent/openspace,
 /area/rogue)
+"ycm" = (
+/obj/structure/rack/rogue/shelf/biggest,
+/obj/item/rogueweapon/sword/long{
+	pixel_y = -6
+	},
+/obj/item/rogueweapon/sword/long{
+	pixel_y = -12
+	},
+/obj/item/rogueweapon/sword/rapier{
+	pixel_x = -7
+	},
+/obj/item/rogueweapon/sword/rapier{
+	pixel_x = -7;
+	pixel_y = -9
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"ycL" = (
+/obj/item/rogueweapon/shield/tower/metal,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "ycO" = (
 /obj/structure/rack/rogue,
 /obj/item/rogueweapon/shield/wood,
@@ -34619,6 +35317,12 @@
 	pixel_x = 4
 	},
 /turf/open/floor/rogue/tile/harem1,
+/area/rogue)
+"ydP" = (
+/obj/structure/mineral_door/wood/deadbolt{
+	dir = 1
+	},
+/turf/open/floor/rogue/blocks/green,
 /area/rogue)
 "yeo" = (
 /obj/structure/fluff/walldeco/artificerflag{
@@ -80385,7 +81089,7 @@ meZ
 iPn
 ePf
 aAl
-nhQ
+rrC
 vyk
 wJC
 rce
@@ -80952,11 +81656,11 @@ lmC
 lFa
 lFa
 kJO
+gVc
+nSh
+dUL
 lFa
-lFa
-lFa
-lFa
-lFa
+rGb
 lFa
 lFa
 lFa
@@ -81384,11 +82088,11 @@ iwe
 qgG
 xBT
 lFa
-lFa
-lFa
-lFa
-lFa
-lFa
+euN
+lob
+hXC
+lEE
+eNr
 lFa
 lFa
 lFa
@@ -81673,7 +82377,7 @@ bNv
 rce
 wJC
 uEK
-mJW
+rrC
 aAl
 xvM
 mTi
@@ -81816,11 +82520,11 @@ qbi
 kfr
 vaV
 pDI
-lFa
+xVA
 kTX
-lFa
-lFa
-lFa
+aWs
+grg
+hoF
 lFa
 lFa
 lFa
@@ -82248,11 +82952,11 @@ mPd
 tYk
 jgF
 eXf
-lFa
+nFj
 tSM
 lFa
-lFa
-lFa
+qSq
+mcs
 lFa
 lFa
 lFa
@@ -83116,7 +83820,7 @@ bVC
 vhz
 hme
 aqn
-lFa
+dUH
 lFa
 lFa
 lFa
@@ -83546,10 +84250,10 @@ rQY
 lFa
 fgv
 oIJ
+ejf
 lFa
-lFa
-lFa
-lFa
+iMG
+ycL
 lFa
 lFa
 lFa
@@ -83978,10 +84682,10 @@ lFa
 uqm
 oFj
 eBZ
-lFa
-lFa
-lFa
-lFa
+ejf
+ctE
+mEA
+tCy
 lFa
 lFa
 lFa
@@ -84411,8 +85115,8 @@ lFa
 cRr
 sFN
 lFa
-lFa
-lFa
+xXd
+bVC
 lFa
 lFa
 lFa
@@ -85275,7 +85979,7 @@ xXd
 fFe
 lFa
 cuB
-lFa
+jFb
 lFa
 lFa
 lFa
@@ -99062,19 +99766,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+nUh
+vRR
+nUh
+vRR
+nUh
+nUh
+wfL
+slZ
+cIG
+nUh
+nUh
+vRR
 rce
 rce
 rce
@@ -99494,19 +100198,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+gbZ
+oUa
+slZ
+tIJ
+tIJ
+vVR
+asp
+onO
+bGI
+asp
+onO
+vGv
+nSC
 rce
 rce
 rce
@@ -99926,19 +100630,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+jgT
+vRR
+fOT
+tIJ
+gAC
+onO
+bGI
+asp
+onO
+bGI
+asp
+nSC
 rce
 rce
 rce
@@ -100358,19 +101062,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nSC
+rGI
+nSC
+gYl
+jcN
+aFs
+hoM
+gin
+wHL
+hoM
+gin
+wHL
+nSC
 rce
 rce
 rce
@@ -100790,19 +101494,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+rGI
+nrh
+gYl
+jcN
+bFL
+gds
+gds
+gds
+gds
+gds
+gds
+vRR
 rce
 rce
 rce
@@ -101222,19 +101926,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+rGI
+nrh
+miG
+udj
+udj
+jsy
+udj
+udj
+udj
+udj
+udj
+udj
+lFa
 rce
 rce
 rce
@@ -101654,19 +102358,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+rGI
+vRR
+hJg
+mqs
+mqs
+tkS
+mqs
+mqs
+mqs
+mqs
+mqs
+mqs
+lFa
 rce
 rce
 rce
@@ -102086,19 +102790,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+rGI
+nrh
+fWi
+fcm
+fcm
+wbn
+fcm
+fcm
+fcm
+fcm
+fcm
+fcm
+lFa
 rce
 rce
 rce
@@ -102518,19 +103222,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+rGI
+nrh
+gYl
+jcN
+bFL
+gds
+gds
+gds
+gds
+gds
+gds
+vRR
 rce
 rce
 rce
@@ -102950,19 +103654,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nSC
+rGI
+nSC
+gYl
+jcN
+uBe
+gbp
+mqX
+gnd
+gbp
+mqX
+gnd
+gbZ
 rce
 rce
 rce
@@ -103382,19 +104086,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+qUQ
+vRR
+aqE
+tIJ
+caG
+onO
+bGI
+asp
+onO
+bGI
+asp
+dCI
 rce
 rce
 rce
@@ -103630,36 +104334,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -103814,19 +104518,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+gbZ
+oUa
+slZ
+tIJ
+ljo
+vDn
+bGI
+asp
+onO
+bGI
+asp
+onO
+nSC
 rce
 rce
 rce
@@ -104062,36 +104766,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+sfG
+fvY
+fvY
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -104246,19 +104950,19 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+nUh
+vRR
+nUh
+vRR
+nUh
+nUh
+wfL
+slZ
+cIG
+nUh
+nUh
+vRR
 rce
 rce
 rce
@@ -104494,36 +105198,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+sfG
+fvY
+fvY
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -104926,36 +105630,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fvY
+ldy
+ldy
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -105358,36 +106062,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+yaG
+yaG
+yaG
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -105790,36 +106494,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+sMA
+kqk
+kqk
+kqk
+sMA
+kqk
+kqk
+sMA
+qjh
+yaG
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -106222,36 +106926,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+kqk
+bYN
+pId
+rGI
+kqk
+rGI
+pId
+nAd
+sMA
+sMA
+ooz
+ooz
+ooz
+sMA
+ooz
+ooz
+sMA
+rqe
+sMA
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -106654,36 +107358,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+sMA
+sMA
+okr
+sMA
+kqk
+sMA
+okr
+sMA
+kqk
+iVM
+qjh
+qjh
+qjh
+hHM
+qjh
+qjh
+tNj
+gDB
+sMA
+sMA
+fYe
+fYe
 rce
 wJC
 wJC
@@ -107086,36 +107790,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+uzx
+rpt
+mFs
+rGI
+mFs
+rpt
+uzx
+kqk
+ooz
+qjh
+ooz
+ooz
+qjh
+ooz
+ooz
+ooz
+ooz
+ooz
+kqk
+fYe
+fYe
 rce
 wJC
 wJC
@@ -107518,36 +108222,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+haL
+eou
+aUC
+mFs
+rsG
+bNv
+nZo
+kqk
+ooz
+qjh
+ooz
+ooz
+qjh
+jcN
+jcN
+jcN
+jcN
+pOS
+kqk
+fYe
+fYe
 rce
 wJC
 wJC
@@ -107950,36 +108654,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+fxR
+eou
+dgq
+mFs
+inZ
+bNv
+kXb
+sMA
+xiG
+mTi
+ooz
+ooz
+qjh
+qcS
+qcS
+qcS
+qcS
+qcS
+sMA
+fYe
+fYe
 rce
 wJC
 wJC
@@ -108382,36 +109086,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+kLy
+rpt
+rpt
+mFs
+rpt
+rpt
+dos
+sMA
+sqH
+mTi
+ooz
+ooz
+qjh
+jcN
+jcN
+jcN
+jcN
+pOS
+kqk
+fYe
+fYe
 rce
 wJC
 wJC
@@ -108814,36 +109518,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+sMA
+bgH
+jqU
+hfD
+nrh
+hfD
+jqU
+bgH
+sMA
+xWl
+mTi
+qjh
+qjh
+qjh
+ooz
+ooz
+ooz
+wzM
+pOI
+kqk
+fYe
+fYe
 rce
 wJC
 wJC
@@ -109246,36 +109950,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+fhB
+fhB
+fhB
+fhB
+fhB
+fhB
+fhB
+kqk
+fzv
+qjh
+qjh
+qjh
+wBN
+sMA
+kqk
+kqk
+kqk
+kqk
+nrh
+fYe
+fYe
 rce
 wJC
 wJC
@@ -109678,36 +110382,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nrh
+uTo
+fhB
+fhB
+fhB
+fhB
+fhB
+fZS
+kqk
+ooz
+mTi
+mTi
+mTi
+ooz
+kqk
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 wJC
 wJC
@@ -110110,36 +110814,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+mFs
+qeK
+fhB
+fhB
+fhB
+fhB
+fhB
+muw
+kqk
+vKQ
+gen
+mTi
+gen
+ooz
+kqk
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 rce
 rce
@@ -110542,6 +111246,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+kqk
+kqk
+kqk
+nrh
+etT
+sMA
+lFa
+sMA
+etT
+nrh
+sMA
+kqk
+sMA
+lSi
+sMA
+kqk
+sMA
+sMA
+sMA
+fYe
+fYe
+fYe
+fYe
+fYe
 rce
 rce
 rce
@@ -110577,43 +111311,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+vRR
+rpt
+rpt
+rpt
+rpt
+rpt
 rce
 rce
 rce
@@ -110974,6 +111678,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fhB
+fhB
+xvo
+fhB
+fhB
+xvo
+xvo
+xvo
+fhB
+fhB
+xvo
+fhB
+fhB
+fhB
+xvo
+xvo
+fhB
+sMA
+vRR
+nUh
+nUh
+vRR
+fYe
+fYe
 rce
 rce
 rce
@@ -111009,43 +111743,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+szx
+szx
+szx
+szx
+szx
+szx
 rce
 rce
 rce
@@ -111406,6 +112110,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fhB
+xvo
+xvo
+fhB
+xvo
+xvo
+fhB
+xvo
+fhB
+xvo
+xvo
+xvo
+fhB
+fhB
+fhB
+xvo
+xvo
+xaz
+ekj
+lFa
+ekR
+nSC
+sMA
+sMA
 rce
 rce
 rce
@@ -111441,43 +112175,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nrh
+iXL
+udj
+wXh
+vGN
+udj
+udj
 rce
 rce
 rce
@@ -111838,6 +112542,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fhB
+xvo
+sMA
+sMA
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+sMA
+sMA
+fhB
+sMA
+fhB
+xaz
+sTA
+lFa
+ekR
+nSC
+lFa
+sMA
 rce
 rce
 rce
@@ -111873,43 +112607,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+uEK
+aww
+qXK
+qYm
+iIU
+vCp
+mqs
 rce
 rce
 rce
@@ -112270,6 +112974,36 @@ rce
 rce
 rce
 rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+xvo
+xvo
+sMA
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+sMA
+fhB
+fhB
+fhB
+xaz
+ekj
+lFa
+lFa
+vRR
+lFa
+sMA
 rce
 rce
 rce
@@ -112305,43 +113039,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+nrh
+iXL
+fcm
+mHp
+muU
+fcm
+fcm
 rce
 rce
 rce
@@ -112702,6 +113406,36 @@ rce
 rce
 rce
 rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+mFs
+mFs
+jht
+hAJ
+hAJ
+hAJ
+jht
+mFs
+mFs
+nrh
+hOr
+hOr
+hOr
+nrh
+mFs
+nrh
+etT
+nrh
+mFs
+nrh
 rce
 rce
 rce
@@ -112737,43 +113471,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+szx
+szx
+szx
+szx
+szx
+szx
 rce
 rce
 rce
@@ -113134,6 +113838,36 @@ rce
 rce
 rce
 rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+sMA
+mFs
+mFs
+jht
+tVV
+eZn
+gCn
+xiz
+jht
+jht
+mFs
+rGI
+ekj
+sTA
+ekj
+rGI
+ycV
+gCn
+gCn
+gCn
+flb
+mFs
 rce
 rce
 rce
@@ -113169,43 +113903,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+vRR
+vRR
+rpt
+rpt
+rpt
+rpt
+rpt
 rce
 rce
 rce
@@ -113566,6 +114270,36 @@ rce
 rce
 rce
 rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+jht
+tVV
+eBA
+gCn
+oIT
+gCn
+obr
+snR
+vRR
+nrh
+oDN
+hOr
+hOr
+nrh
+iQr
+gCn
+gCn
+gCn
+xck
+mFs
 rce
 rce
 rce
@@ -113601,43 +114335,13 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+wJC
+vRR
+nUh
+nUh
+nUh
+nUh
+nUh
 rce
 rce
 rce
@@ -113998,36 +114702,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+snR
+pxe
+pTi
+udj
+udj
+udj
+udj
+jht
+nrh
+tSE
+oUa
+oUa
+oUa
+etT
+rNQ
+gCn
+sAY
+gCn
+jAB
+mFs
 rce
 rce
 rce
@@ -114430,36 +115134,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+jht
+iwL
+qNS
+bCx
+bCx
+bCx
+bCx
+ifx
+obO
+rPf
+oUa
+oUa
+oUa
+oCc
+gCn
+gCn
+rGI
+gCn
+bvb
+nrh
 rce
 rce
 rce
@@ -114862,36 +115566,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+snR
+epR
+sfQ
+fcm
+fcm
+fcm
+fcm
+jht
+nrh
+pzc
+oUa
+oUa
+oUa
+etT
+rRz
+gCn
+sAY
+gCn
+utx
+mFs
 rce
 rce
 rce
@@ -115294,36 +115998,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+jht
+iEl
+wIJ
+gCn
+gCn
+eZn
+myF
+snR
+vRR
+nrh
+oDN
+hOr
+hOr
+nrh
+kuw
+gCn
+gCn
+gCn
+kiO
+mFs
 rce
 rce
 rce
@@ -115726,36 +116430,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+sMA
+mFs
+mFs
+jht
+iEl
+uAh
+gCn
+oIT
+jht
+jht
+mFs
+rGI
+ekj
+sTA
+ekj
+rGI
+ycm
+gCn
+gCn
+gCn
+kKt
+mFs
 rce
 rce
 rce
@@ -116158,36 +116862,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+kqk
+mFs
+mFs
+mFs
+jht
+hAJ
+hAJ
+hAJ
+jht
+mFs
+mFs
+nrh
+hOr
+hOr
+hOr
+nrh
+mFs
+nrh
+etT
+nrh
+mFs
+nrh
 rce
 rce
 rce
@@ -116590,36 +117294,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+sMA
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+mFs
+sMA
+fhB
+fhB
+fhB
+xaz
+lFa
+lFa
+lFa
+lFa
+lFa
+sMA
 rce
 rce
 rce
@@ -117022,36 +117726,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+qME
+sMA
+sMA
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+kqk
+sMA
+sMA
+fhB
+sMA
+xvo
+xaz
+lFa
+sMA
+lFa
+lFa
+lFa
+sMA
 rce
 rce
 rce
@@ -117454,36 +118158,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fhB
+xvo
+fhB
+fhB
+xvo
+xvo
+xvo
+xvo
+fhB
+xvo
+fhB
+fhB
+fhB
+fhB
+fhB
+xvo
+xvo
+fKm
+lFa
+lFa
+lFa
+sMA
+sMA
+sMA
 rce
 rce
 rce
@@ -117886,36 +118590,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fhB
+xvo
+xvo
+xvo
+xvo
+fhB
+fhB
+fhB
+fhB
+xvo
+xvo
+xvo
+xvo
+fhB
+xvo
+xvo
+fhB
+sMA
+mfa
+mfa
+mfa
+sMA
+fYe
+fYe
 rce
 rce
 rce
@@ -118318,36 +119022,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+sMA
+sMA
+sMA
+sMA
+vRR
+jVF
+lSi
+cIG
+vRR
+sMA
+sMA
+sMA
+ldV
+sMA
+sMA
+sMA
+sMA
+vRR
+ekj
+sTA
+ekj
+vRR
+fYe
+fYe
 rce
 rce
 rce
@@ -118750,36 +119454,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+sFG
+bgf
+mFE
+nSC
+nrh
+bYN
+ydP
+uqh
+poI
+sMA
+sMA
+rGI
+muX
+oUa
+oUa
+oUa
+aXu
+fYe
+fYe
 rce
 rce
 rce
@@ -119182,36 +119886,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+maO
+bgf
+vni
+nSC
+sMA
+sMA
+sMA
+nrh
+sMA
+sMA
+sMA
+rGI
+muX
+oUa
+osL
+oUa
+aXu
+fYe
+fYe
 rce
 rce
 rce
@@ -119614,36 +120318,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+nHy
+bgf
+fvh
+vRR
+nUh
+nUh
+nUh
+vRR
+nrh
+nUh
+nUh
+nUh
+vRR
+nUh
+nUh
+nUh
+vRR
+fYe
+fYe
 rce
 rce
 rce
@@ -120046,36 +120750,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+nHy
+bgf
+bgf
+jUM
+jUM
+jUM
+jUM
+lSi
+jUM
+jUM
+jUM
+xaz
+nSC
+fYe
+fYe
+fYe
+fYe
+sMA
+sMA
 rce
 rce
 rce
@@ -120478,36 +121182,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+uWO
+nGG
+cEg
+jUM
+cvp
+cEg
+jUM
+vRR
+jUM
+tsR
+ihj
+cIG
+rGI
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -120910,36 +121614,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+aAh
+sFY
+tsR
+ihj
+iEA
+peS
+lmZ
+nSC
+jEX
+uZZ
+uyq
+mpG
+nSC
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -121342,36 +122046,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+beQ
+vAa
+uwV
+fFO
+hvd
+jGC
+hSQ
+nSC
+cvG
+uyq
+uyq
+iRT
+nSC
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -121774,36 +122478,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+nSC
+jYV
+iyS
+nWP
+sWv
+vQS
+bfu
+cHb
+nSC
+aVB
+uyq
+uyq
+iUt
+nSC
+fYe
+fYe
+fYe
+fYe
+sMA
+sMA
 rce
 rce
 rce
@@ -122206,36 +122910,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+vRR
+nUh
+nUh
+nUh
+nUh
+nUh
+nUh
+nUh
+vRR
+nUh
+nUh
+nUh
+nUh
+vRR
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -122638,36 +123342,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -123070,36 +123774,36 @@ rce
 rce
 rce
 rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
-rce
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+fYe
+sMA
+fYe
 rce
 rce
 rce
@@ -168436,7 +169140,7 @@ vRR
 nnd
 nnd
 vRR
-nUh
+nSC
 vRR
 aNC
 wJC

@@ -43,3 +43,33 @@
 
 /turf/open/floor/carpet/inn_colored/orange
 	icon_state = "inn_orange"
+
+/turf/open/floor/carpet/teuval/lord/innercorner
+	icon = 'modular_teuval/icons/turf/inn.dmi'
+	icon_state = "lordcarpet_corner"
+
+/turf/open/floor/carpet/inn_colored/outercorner
+	icon = 'modular_teuval/icons/turf/inn.dmi'
+	icon_state = "lordcarpet_corner2"
+
+
+/turf/open/floor/rogue/tile/teuval/bfloorz
+	icon = 'modular_teuval/icons/turf/inn.dmi'
+	icon_state = "bfloorz_bluesih"
+
+/turf/open/floor/rogue/tile/teuval/bfloorz/red1
+	icon_state = "bfloorz_red1"
+
+/turf/open/floor/rogue/tile/teuval/bfloorz/red2
+	icon_state = "bfloorz_red2"
+
+/turf/open/floor/rogue/tile/teuval/bfloorz/green
+	icon_state = "bfloorz_green"
+
+/turf/open/floor/rogue/tile/teuval/bfloorz/gray
+	icon_state = "bfloorz_grey"
+
+/turf/open/floor/rogue/tile/teuval/bfloorz/black
+	icon_state = "bfloorz_black"
+
+

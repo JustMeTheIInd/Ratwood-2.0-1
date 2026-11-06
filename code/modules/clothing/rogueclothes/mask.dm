@@ -102,6 +102,7 @@
 		lensmoved = FALSE
 
 /obj/item/clothing/mask/rogue/spectacles/golden
+	is_gold = TRUE
 	name = "golden spectacles"
 	icon_state = "goggles"
 	max_integrity = 35
@@ -191,6 +192,7 @@
 	block2add = FOV_LEFT
 
 /obj/item/clothing/mask/rogue/lordmask
+	is_gold = TRUE
 	name = "golden halfmask"
 	desc = "Half of your face turned gold."
 	icon_state = "lmask"
@@ -428,6 +430,16 @@
 	icon_state = "psydonmask"
 	item_state = "psydonmask"
 
+/obj/item/clothing/mask/rogue/facemask/steel/graggar
+	name = "vicious jawmask"
+	desc = "Shattered jaws, chipped teeth, sunken metal - fit for a skull of the same. It snarls in mimicry of the Sinistar's visage."
+	icon_state = "graggarplatemask"
+	body_parts_covered = MOUTH|NOSE
+	flags_inv = HIDEFACE|HIDESNOUT
+
+/obj/item/clothing/mask/rogue/facemask/steel/graggar/ComponentInitialize()
+	AddComponent(/datum/component/cursed_item, TRAIT_HORDE, "ARMOR", "RENDERED ASUNDER")
+
 /*
 /obj/item/clothing/mask/rogue/facemask/prisoner
 	name = "cursed mask"
@@ -513,6 +525,7 @@
 	icon_state = "steppemask_snout"
 
 /obj/item/clothing/mask/rogue/facemask/goldmask
+	is_gold = TRUE
 	name = "Gold Mask"
 	icon_state = "goldmask"
 	max_integrity = ARMOR_INT_MASK_GOLD
@@ -968,3 +981,105 @@
 	icon_state = "bduelist"
 	armor = ARMOR_BRONZE
 	max_integrity = ARMOR_INT_MASK_BRONZE + 50//worse protection than iron goggles so it gets a slight buff
+
+// PADDED MASKS, pretty much like the sack mask except is looking PRETTIER + has a state that's rolled down to show your identity.
+
+/obj/item/clothing/mask/rogue/facemask/padded
+	name = "padded mask"
+	desc = "A padded cloth mask with a visor, it will prevent bad smells more than damage."
+	icon_state = "gambesonmask"
+	blocksound = SOFTHIT
+	break_sound = 'sound/foley/cloth_rip.ogg'
+	drop_sound = 'sound/foley/dropsound/cloth_drop.ogg'
+	max_integrity = ARMOR_INT_MASK_CLOTH
+	armor = ARMOR_PADDED
+	adjustable = CAN_CADJUST
+	sewrepair = TRUE
+	salvage_result = /obj/item/natural/fibers
+	salvage_amount = 1
+	smeltresult = /obj/item/ash
+
+/obj/item/clothing/mask/rogue/facemask/padded/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/rummaging-03.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+/obj/item/clothing/mask/rogue/facemask/leather
+	name = "padded leather mask"
+	desc = "A padded leather mask with a visor, it will prevent bad smells and some damage."
+	icon_state = "leathermask"
+	blocksound = SOFTHIT
+	break_sound = 'sound/foley/cloth_rip.ogg'
+	drop_sound = 'sound/foley/dropsound/chain_drop.ogg'
+	max_integrity = ARMOR_INT_MASK_LEATHER //slightly more durable than the padded mask
+	armor = ARMOR_LEATHER
+	adjustable = CAN_CADJUST
+	sewrepair = TRUE
+	salvage_result = /obj/item/natural/hide/cured
+	salvage_amount = 1
+	smeltresult = /obj/item/ash
+
+/obj/item/clothing/mask/rogue/facemask/leather/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/rummaging-03.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+//chainmaille masks = pretty much like a normal mask except is made to protect against cutting damage instead of blunt damage.
+
+/obj/item/clothing/mask/rogue/facemask/maille
+	name = "iron chainmaille mask"
+	desc = "A padded chainmaille mask that will protect against some damage and can be rolled down to show your identity."
+	icon_state = "imaillemask"
+	blocksound = CHAINHIT
+	drop_sound = 'sound/foley/dropsound/chain_drop.ogg'
+	pickup_sound = 'sound/foley/equip/equip_armor_chain.ogg'
+	equip_sound = 'sound/foley/equip/equip_armor_chain.ogg'
+	max_integrity = ARMOR_INT_MASK_IRON_MAILLE
+	armor = ARMOR_MAILLE
+	adjustable = CAN_CADJUST
+	toggle_icon_state = TRUE
+
+/obj/item/clothing/mask/rogue/facemask/maille/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/chain_equip.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+/obj/item/clothing/mask/rogue/facemask/steel/maille
+	name = "steel chainmaille mask"
+	desc = "A padded chainmaille mask that will protect against some damage and can be rolled down to show your identity."
+	icon_state = "smaillemask"
+	blocksound = CHAINHIT
+	drop_sound = 'sound/foley/dropsound/chain_drop.ogg'
+	pickup_sound = 'sound/foley/equip/equip_armor_chain.ogg'
+	equip_sound = 'sound/foley/equip/equip_armor_chain.ogg'
+	max_integrity = ARMOR_INT_MASK_STEEL_MAILLE //maille's get less defense but more durability than fullplate masks
+	armor = ARMOR_MAILLE
+	adjustable = CAN_CADJUST
+	toggle_icon_state = TRUE
+
+/obj/item/clothing/mask/rogue/facemask/steel/maille/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/chain_equip.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+/obj/item/clothing/mask/rogue/facemask/steel/maille/fluted
+	name = "steel fluted chainmaille mask"
+	desc = "A padded chainmaille mask that will protect against some damage and can be rolled down to show your identity. The fluted design is meant to deflect blows and increase durability."
+	icon_state = "sflutedmask"
+
+/obj/item/clothing/mask/rogue/facemask/steel/maille/fluted/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/chain_equip.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+/obj/item/clothing/mask/rogue/facemask/maille/fluted
+	name = "iron fluted chainmaille mask"
+	desc = "A padded chainmaille mask that will protect against some damage and can be rolled down to show your identity. The fluted design is meant to deflect blows and increase durability."
+	icon_state = "iflutedmask"
+
+/obj/item/clothing/mask/rogue/facemask/maille/fluted/ComponentInitialize()
+	AddComponent(/datum/component/adjustable_clothing, NECK, null, null, 'sound/foley/equip/chain_equip.ogg', null, (UPD_HEAD|UPD_MASK))	//Standard mask
+
+/obj/item/clothing/mask/rogue/spectacles/fancy/dark
+	name = "fancy tinted spectacles"
+	desc = "Delicate, thin-lensed spectacles of foreign make, their craft finer than most local wares. This variant has a darker tint to its lenses."
+	icon_state = "glassesb_dark"
+
+/obj/item/clothing/mask/rogue/spectacles/monocle
+	name = "silver monocle"
+	icon_state = "monocle"
+	max_integrity = 35
+
+/obj/item/clothing/mask/rogue/lordmask/naledi/lesser
+	name = "naledian runed mask"
+	desc = "Runes and wards, meant for daemons; the gold has somehow rusted in unnatural, impossible agony. The most prominent of these etchings is in the shape of the Naledian psycross. Lightly armored to protect the wearer's face."

@@ -1898,6 +1898,10 @@
 	},
 /turf/open/floor/rogue/tile/harem1,
 /area/rogue)
+"blr" = (
+/obj/item/clothing/suit/roguetown/shirt/undershirt/sailor/red,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "blz" = (
 /obj/structure/rack/rogue/shelf/biggest,
 /obj/item/clothing/suit/roguetown/armor/plate/half,
@@ -9593,6 +9597,10 @@
 	},
 /turf/open/transparent/openspace,
 /area/rogue)
+"gwy" = (
+/obj/item/rogueweapon/sword/rapier/vaquero,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "gwz" = (
 /obj/structure/table/wood/large_table/middle_west,
 /obj/structure/fluff/walldeco/painting/seraphina{
@@ -11302,6 +11310,10 @@
 "hHM" = (
 /obj/machinery/light/rogue/candle/l,
 /turf/open/floor/rogue/ruinedwood/spiral,
+/area/rogue)
+"hHP" = (
+/obj/item/clothing/suit/roguetown/shirt/undershirt/red,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "hIq" = (
 /obj/machinery/light/rogue/candle/blue,
@@ -31457,6 +31469,10 @@
 	},
 /turf/open/floor/rogue/tile/masonic/inverted,
 /area/rogue)
+"vEp" = (
+/obj/item/rogueweapon/sword/rapier/dec,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "vEz" = (
 /obj/effect/landmark/start/councillor{
 	dir = 4
@@ -34475,6 +34491,10 @@
 "xDI" = (
 /obj/structure/flora/roguegrass/bush,
 /turf/open/floor/rogue/grass,
+/area/rogue)
+"xDV" = (
+/obj/item/clothing/shoes/roguetown/boots/otavan/inqboots,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "xDW" = (
 /obj/structure/table/vtable{
@@ -86409,7 +86429,7 @@ lcF
 lFa
 sSE
 uiR
-lFa
+xDV
 lFa
 lFa
 lFa
@@ -86843,7 +86863,7 @@ weL
 lFa
 lFa
 lFa
-lFa
+blr
 lFa
 lFa
 lFa
@@ -87274,7 +87294,7 @@ gKM
 qXy
 kWY
 oXU
-lFa
+hHP
 lFa
 lFa
 lFa
@@ -87708,7 +87728,7 @@ xdI
 lFa
 lFa
 lFa
-lFa
+vEp
 lFa
 lFa
 lFa
@@ -88572,7 +88592,7 @@ lFa
 lFa
 lFa
 lFa
-lFa
+gwy
 lFa
 lFa
 lFa

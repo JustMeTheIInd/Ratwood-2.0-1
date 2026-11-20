@@ -25,18 +25,58 @@ obj/item/paper/teuval/lore
 	SENTENCE: MINIMUM 24 MONTHS OF CONFINEMENT. EDUCATION ON THE TRUTH OF PSYDON'S ENDURANCE. SUMMARY EXECUTION IF EDUCATION ATTEMPT PROVES UNSUCCESSFUL.\
 	\
 	NAME: Johan\
-	FAITH: WORSHIP OF THE TEN SAINTS. (PATRONAGE OF ASTRATA.)\
+	FAITH: WORSHIP OF THE TEN SAINTS. (PATRONAGE OF ST. ASTRATA.)\
 	AGE: 23 YILS.\
 	ANCESTRY: FERENTIAN.\
 	CRIME: PASSING INTERACTION WITH A HERETICAL WORSHIPPER OF THE ARCH-WHORE UNDER THE GUISE OF A 'BATHMAIDEN'\
 	SENTENCE: 6 MONTHS OF CONFINEMENT. DEPRIVAL OF ALL FOOD AND DRINK BEYOND THE BARE NECESSETIY, DAILY WHIPPING.\
 	\
 	NAME: Zigfrid.\
-	FAITH: WORSHIP OF THE TEN SAINTS. (PATRONAGE OF RAVOX.)\
+	FAITH: WORSHIP OF THE TEN SAINTS. (PATRONAGE OF ST. RAVOX.)\
 	AGE: 45 YILS.\
 	ANCESTRY: GRENZEL.\
-	CRIME: FAILURE TO PROPERLY MEET THE DEMANDS OF THE CONTRACT MADE BETWEEN THE FUNCTIONARIES OF THE HOLY OTAVAN INQUISITION, AND HIM. FAILURE TO PROPERLY FELL A GRAGGARITE BERSERKER IN BATTLE.\
+	CRIME: FAILURE TO PROPERLY MEET THE DEMANDS OF THE CONTRACT MADE BETWEEN THE FUNCTIONARIES OF THE HOLY OTAVAN INQUISITION, AND THE ACCUSED. FAILURE TO PROPERLY FELL A GRAGGARITE BERSERKER IN BATTLE.\
 	SENTENCE: 14 MONTHS OF CONFINEMENT. SEIZURE OF WEAPONRY.\
+	"
 
-	
+/obj/item/paper/teuval/lore/captain
+	name = "Note from the Lord-Captain"
+	info = "To the daring group of Rogueish fiends, dead-set upon plundering my Most Glorious Airship.\
+	\
+	If you are reading this, then accept my greatest congratulations! It is very much apparent, that your skills aren't o
 
+/// Enduring version of weapons and select armor, for the purpose of NPCs. Inherit all but the name, smeltresult, silver_status and color
+/// Made to prevent people gathering one morbilion silverblessed ingots.
+
+/obj/item/rogueweapon/sword/short/psy/old
+	name = "enduring psydonic shortsword"
+	is_silver = FALSE
+	color = "#848484"
+	smeltresult = /obj/item/ingot/steel
+
+/obj/item/clothing/head/roguetown/helmet/heavy/psybucket/old
+	name = "enduring psydonic bucket helmet"
+	is_silver = FALSE
+	color = "#848484"
+	smeltresult = /obj/item/ingot/steel
+
+/obj/item/clothing/head/roguetown/helmet/heavy/psydonbarbute/old
+	name = "enduring psydonic barbute"
+	is_silver = FALSE
+	color = "#848484"
+	smeltresult = /obj/item/ingot/steel
+
+/obj/item/clothing/head/roguetown/helmet/heavy/psysallet/old
+	name = "enduring psydonic sallet"
+	is_silver = FALSE
+	color = "#848484"
+	smeltresult = /obj/item/ingot/steel
+
+/obj/item/rogueweapon/whip/psywhip_lesser/old
+	name = "enduring psydonic whip"
+	is_silver = FALSE
+	color = "#848484"
+	smeltresult = /obj/item/ingot/steel
+
+/obj/item/clothing/neck/roguetown/coif/heavypadding/inq
+	color = "#a32121"

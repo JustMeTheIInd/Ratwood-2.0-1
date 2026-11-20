@@ -47,7 +47,6 @@
 		organ_eyes.eye_color = pick("27becc", "35cc27", "000000")
 	update_hair()
 	update_body()
-	var/obj/item/bodypart/head/head = get_bodypart(BODY_ZONE_HEAD)
 
 /mob/living/carbon/human/species/human/northern/zcultist/npc_idle()
 	if(m_intent == MOVE_INTENT_SNEAK)
@@ -84,11 +83,11 @@
 	beltl = /obj/item/clothing/neck/roguetown/psicross/inhumen/ancient
 	switch(rand(1, 100))
 		if(1 to 85)
-				beltr = null
+			beltr = null
 		if(86 to 98)
-				beltr = /obj/item/storage/belt/rogue/pouch/coins/poor
+			beltr = /obj/item/storage/belt/rogue/pouch/coins/poor
 		if(98 to 100)
-				beltr = /obj/item/storage/belt/rogue/pouch/coins/mid
+			beltr = /obj/item/storage/belt/rogue/pouch/coins/mid
 	H.STASTR = 11
 	H.STASPD = 9
 	H.STACON = 11

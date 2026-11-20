@@ -11,8 +11,7 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 	flee_in_pain = FALSE
 	a_intent = INTENT_HELP
 	d_intent = INTENT_PARRY
-	is_silent = TRUE
-	possible_mmb_intents = list(INTENT_BITE, INTENT_JUMP, INTENT_KICK, INTENT_STEAL)
+	possible_mmb_intents = list(INTENT_BITE, INTENT_JUMP, INTENT_KICK,)
 	possible_rmb_intents = list(
 		/datum/rmb_intent/feint,\
 		/datum/rmb_intent/aimed,\
@@ -20,6 +19,7 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 		/datum/rmb_intent/riposte,\
 		/datum/rmb_intent/weak
 	)
+	var/is_silent = TRUE /// Determines whether or not we will scream our funny lines at people.
 
 /mob/living/carbon/human/species/human/northern/mad_templar/retaliate(mob/living/L)
 	var/newtarg = target
@@ -76,7 +76,6 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 		face_atom(get_step(src,pick(GLOB.cardinals)))
 
 /mob/living/carbon/human/species/human/northern/mad_templar/handle_combat()
-	if(mode == NPC_AI_HUNT)
 	. = ..()
 
 /datum/outfit/job/roguetown/human/species/human/northern/mad_templar/pre_equip(mob/living/carbon/human/H) // Templar is the lowest level, still should be rather formidable.
@@ -129,10 +128,10 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 		cloak = /obj/item/clothing/cloak/templar/noc // lil' bit of flavour. Noccites would PROBABLY help containing evyl ass artyfacts.
 		shirt = /obj/item/clothing/suit/roguetown/shirt/robe/noc
 	else if(prob(25))
-		cloak = /obj/item/clothing/cloak/cleric/noc
+		cloak = /obj/item/clothing/cloak/templar/noc
 		shirt = /obj/item/clothing/suit/roguetown/shirt/robe/noc
 	if(prob(25))
-		r_hand = obj/item/rogueweapon/sword/iron
+		r_hand = /obj/item/rogueweapon/sword/iron
 		l_hand = /obj/item/rogueweapon/shield/iron
 	else if(prob(25))
 		r_hand = /obj/item/rogueweapon/eaglebeak/lucerne
@@ -153,8 +152,7 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 	flee_in_pain = FALSE
 	a_intent = INTENT_HELP
 	d_intent = INTENT_PARRY
-	is_silent = TRUE
-	possible_mmb_intents = list(INTENT_BITE, INTENT_JUMP, INTENT_KICK, INTENT_STEAL)
+	possible_mmb_intents = list(INTENT_BITE, INTENT_JUMP, INTENT_KICK,)
 	possible_rmb_intents = list(
 		/datum/rmb_intent/feint,\
 		/datum/rmb_intent/aimed,\

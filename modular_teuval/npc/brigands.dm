@@ -1,6 +1,6 @@
 // Brigand NPCs. Like highwaymen, but with a bit more variety in terms of skill/equipment. 
 
-GLOBAL_LIST_INIT(highwayman_aggro, world.file2list("strings/rt/highwaymanaggrolines.txt"))
+GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines.txt"))
 
 /mob/living/carbon/human/species/human/northern/brigand
 	aggressive=1
@@ -171,7 +171,7 @@ GLOBAL_LIST_INIT(highwayman_aggro, world.file2list("strings/rt/highwaymanaggroli
 	flee_in_pain = TRUE
 	d_intent = INTENT_PARRY
 	possible_rmb_intents = list()
-	var/is_silent = FALSE /// Determines whether or not we will scream our funny lines at people.
+
 
 	//We're slightly smarter bandits than the peasant militia. 
 	smart_combatant = TRUE
@@ -231,7 +231,7 @@ GLOBAL_LIST_INIT(highwayman_aggro, world.file2list("strings/rt/highwaymanaggroli
 	if(prob(50))
 		armor = /obj/item/clothing/suit/roguetown/armor/brigandine/light
 	if(prob(25))
-	shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/iron
+		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/iron
 	if(prob(50))
 		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron
 	pants = /obj/item/clothing/under/roguetown/chainlegs/iron
@@ -320,7 +320,7 @@ GLOBAL_LIST_INIT(highwayman_aggro, world.file2list("strings/rt/highwaymanaggroli
 		/datum/rmb_intent/riposte,\
 		/datum/rmb_intent/weak
 	)
-	var/is_silent = FALSE /// Determines whether or not we will scream our funny lines at people.
+
 
 	//We're slightly smarter bandits than the peasant militia. 
 	smart_combatant = TRUE
@@ -393,7 +393,7 @@ GLOBAL_LIST_INIT(highwayman_aggro, world.file2list("strings/rt/highwaymanaggroli
 	if(prob(50))
 		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy
 	wrists = /obj/item/clothing/wrists/roguetown/bracers/iron
-	hands = /obj/item/clothing/gloves/roguetown/chain/iron
+	gloves = /obj/item/clothing/gloves/roguetown/chain/iron
 	shoes = /obj/item/clothing/shoes/roguetown/boots/armor/iron
 	pants = /obj/item/clothing/under/roguetown/platelegs/iron
 	if(prob(50))

@@ -6,6 +6,7 @@
 	icon = 'icons/turf/walls/wall.dmi'
 	icon_state = "wall"
 	explosion_block = 1
+	var/explosion_damage_multiplier = 1
 
 	baseturfs = /turf/open/floor/rogue/dirt/road
 
@@ -63,24 +64,30 @@
 /turf/closed/wall/ex_act(severity, target, epicenter, devastation_range, heavy_impact_range, light_impact_range, flame_range)
 	if(isnull(epicenter))
 		if(target == src)
-			dismantle_wall(1, 1)
+			if(explosion_damage_multiplier >= 1 || prob(100 * explosion_damage_multiplier))
+				dismantle_wall(1, 1)
 			return
 		switch(severity)
 			if(EXPLODE_DEVASTATE)
-				var/turf/NT = ScrapeAway()
-				NT.contents_explosion(severity, target)
+				if(explosion_damage_multiplier >= 1 || prob(100 * explosion_damage_multiplier))
+					var/turf/NT = ScrapeAway()
+					NT.contents_explosion(severity, target)
 				return
 			if(EXPLODE_HEAVY)
-				if(prob(50))
-					dismantle_wall(0,1)
-				else
+				if(explosion_damage_multiplier >= 1)
+					if(prob(50))
+						dismantle_wall(0,1)
+					else
+						dismantle_wall(1,1)
+				else if(prob(100 * explosion_damage_multiplier))
 					dismantle_wall(1,1)
 			if(EXPLODE_LIGHT)
-				if(prob(hardness))
+				if(prob(hardness * explosion_damage_multiplier))
 					dismantle_wall(0,1)
 		return
 	if(target == src)
-		dismantle_wall(1, 1)
+		if(explosion_damage_multiplier >= 1 || prob(100 * explosion_damage_multiplier))
+			dismantle_wall(1, 1)
 		return
 	var/ddist = max(0, devastation_range)
 	var/hdist = max(0, heavy_impact_range)
@@ -106,7 +113,7 @@
 		if(EXPLODE_HEAVY)     extra_integrity = 400
 		if(EXPLODE_LIGHT)     extra_integrity = 200
 
-	var/total_damage = round(CLAMP(brute_loss + extra_integrity, 0, max_integrity))
+	var/total_damage = round(CLAMP((brute_loss + extra_integrity) * explosion_damage_multiplier, 0, max_integrity))
 
 	if(total_damage > 0 && !QDELETED(src))
 		take_damage(total_damage, BRUTE, "blunt", 0)

@@ -45,6 +45,17 @@ obj/item/paper/teuval/lore
 	\
 	If you are reading this, then accept my greatest congratulations! It is very much apparent, that your skills aren't o
 
+/obj/item/paper/teuval/lore/massgrave
+	name = "Discarded note."
+	info = "Bastien,\
+	\
+	Do not bother with burying the peasants, they do not deserve the embrace of Saint Necra, for what they had done here.\
+	\
+	Make sure to send the foreman's head to the Prelate, the fool ought to know better than to try excavate THIS site. If he attempts mouthing off to you, write to me immediately, and I shall handle it.\
+	\
+	PSYDON stand with you."
+
+
 /// Enduring version of weapons and select armor, for the purpose of NPCs. Inherit all but the name, smeltresult, silver_status and color
 /// Made to prevent people gathering one morbilion silverblessed ingots.
 

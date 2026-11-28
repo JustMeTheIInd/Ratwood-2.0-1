@@ -7,13 +7,13 @@
 /obj/structure/fluff/walldeco/psybanner/scarlet
 	name = "Scarlet Psydonite Banner"
 	icon_state = "psybanner_scarlet"
-	desc = "A proud and vibrant, banner depicting a pure-white psy-cross upon the backdrop of blood-red scarlet. As HE bleeds for US, so shall WE bleed for HIM."
+	desc = "proud and vibrant, banner depicting a pure-white psy-cross upon the backdrop of blood-red scarlet. As HE bleeds for US, so shall WE bleed for HIM."
 	icon = 'modular_teuval/icons/decoration.dmi'
 
 /obj/structure/fluff/walldeco/psybanner/tennite
 	name = "Tennite Banner"
 	icon_state = "tenbanner_purple"
-		
+	icon = 'modular_teuval/icons/decoration.dmi'
 	desc = "A banner depicting a circle over a cross; the symbolism of the Ten Undivided, the sphere of \
 	Tennite religious practice dedicated to the entirety of the pantheon without favour or preference. \
 	Particularly strongly associated with the Grenzelhoftian Holy See."

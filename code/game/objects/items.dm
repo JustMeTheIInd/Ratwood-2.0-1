@@ -25,6 +25,8 @@ GLOBAL_VAR_INIT(rpg_loot_items, FALSE)
 	//Dimensions of the icon file used when this item is worn, eg: hats.dmi
 	//eg: 32x32 sprite, 64x64 sprite, etc.
 	//allows inhands/worn sprites to be of any size, but still centered on a mob properly
+	///Forces MALE or FEMALE worn sprites for items drawn in only one version, whoever wears them.
+	var/worn_sprite_sex
 	var/worn_x_dimension = 32
 	var/worn_y_dimension = 32
 	//Same as above but for inhands, uses the lefthand_ and righthand_ file vars
@@ -1746,6 +1748,15 @@ GLOBAL_VAR_INIT(rpg_loot_items, FALSE)
 /obj/item/proc/on_embed(obj/item/bodypart/bp)
 	return
 
+/obj/item/proc/has_armor_value()
+	if(istype(src, /obj/item/clothing))
+		var/obj/item/clothing/C = src
+		if(C.armor)
+			var/datum/armor/def_armor = C.armor
+			return def_armor.blunt || def_armor.slash || def_armor.stab || def_armor.piercing
+
+	return FALSE
+
 /obj/item/proc/defense_examine()
 	var/list/str = list()
 	if(istype(src, /obj/item/clothing))
@@ -1860,7 +1871,7 @@ GLOBAL_VAR_INIT(rpg_loot_items, FALSE)
 		obj_destroyed = TRUE
 		acid_melt()
 		return TRUE
-	if (damage_flag == "fire")
+	if (damage_flag == "fire" && (resistance_flags & FLAMMABLE))
 		obj_destroyed = TRUE
 		burn()
 		return TRUE

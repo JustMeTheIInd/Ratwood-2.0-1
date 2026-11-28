@@ -3638,6 +3638,16 @@
 	density = 1
 	},
 /area/rogue)
+"aYZ" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/floor/rogue/churchbrick,
+/area/rogue)
 "aZa" = (
 /obj/structure/bars/steel{
 	color = "#989898"
@@ -24782,6 +24792,12 @@
 	icon_state = "vertw"
 	},
 /area/rogue)
+"gDV" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/water/bath,
+/area/rogue)
 "gDX" = (
 /obj/effect/decal/cobble/mossy{
 	dir = 10;
@@ -28323,6 +28339,10 @@
 /obj/structure/closet/crate/chest,
 /obj/effect/spawner/lootdrop/general_loot_low/x3,
 /turf/open/floor/rogue/ruinedwood/spiral,
+/area/rogue)
+"hBI" = (
+/obj/structure/fluff/walldeco/church/line,
+/turf/open/water/bath,
 /area/rogue)
 "hBN" = (
 /obj/structure/stairs{
@@ -32948,6 +32968,15 @@
 	},
 /turf/open/floor/rogue/carpet,
 /area/rogue)
+"iLK" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/water/bath,
+/area/rogue)
 "iLM" = (
 /obj/effect/decal/cobbleedge{
 	dir = 10;
@@ -35379,6 +35408,15 @@
 "jxf" = (
 /mob/living/simple_animal/hostile/retaliate/rogue/wolf,
 /turf/open/floor/rogue/naturalstone,
+/area/rogue)
+"jxg" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/water/bath,
 /area/rogue)
 "jxz" = (
 /obj/structure/fluff/railing/wood/north{
@@ -42808,6 +42846,12 @@
 /obj/structure/bookcase/random,
 /turf/open/floor/rogue/ruinedwood/herringbone_clear,
 /area/rogue)
+"lxA" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/turf/open/water/bath,
+/area/rogue)
 "lxB" = (
 /obj/structure/toilet,
 /obj/effect/decal/cobble/mossy{
@@ -48600,6 +48644,16 @@
 	dir = 10
 	},
 /turf/open/floor/rogue/grass,
+/area/rogue)
+"mSm" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/floor/rogue/churchbrick,
 /area/rogue)
 "mSx" = (
 /obj/structure/flora/roguegrass/bush/winter{
@@ -79456,6 +79510,13 @@
 /obj/structure/flora/newleaf,
 /turf/open/floor/rogue/grassyel,
 /area/rogue)
+"vyH" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line,
+/turf/open/floor/rogue/churchbrick,
+/area/rogue)
 "vyY" = (
 /obj/effect/landmark/quest_spawner/easy,
 /turf/open/floor/rogue/naturalstone,
@@ -84606,6 +84667,12 @@
 "wNC" = (
 /obj/structure/flora/roguegrass/water,
 /turf/open/floor/rogue/dirt,
+/area/rogue)
+"wNI" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/water/bath,
 /area/rogue)
 "wNL" = (
 /obj/effect/decal/edge{
@@ -172202,9 +172269,9 @@ stb
 fhX
 wMK
 wMK
-daT
-daT
-daT
+iLK
+wNI
+otw
 wMK
 wMK
 fhX
@@ -172604,9 +172671,9 @@ cIn
 gMx
 wMK
 wMK
-daT
-daT
-daT
+lxA
+mSm
+hBI
 wMK
 wMK
 fhX
@@ -173003,12 +173070,12 @@ dEZ
 jqP
 jqP
 tqF
-stb
+kyE
 wMK
 wMK
-daT
-daT
-daT
+lxA
+vyH
+hBI
 wMK
 wMK
 fhX
@@ -173408,9 +173475,9 @@ cIn
 gMx
 wMK
 wMK
-daT
-daT
-daT
+lxA
+aYZ
+hBI
 wMK
 wMK
 fhX
@@ -173810,9 +173877,9 @@ stb
 fhX
 wMK
 wMK
-daT
-daT
-daT
+jxg
+gDV
+qhI
 wMK
 wMK
 fhX
@@ -441807,8 +441874,8 @@ stb
 stb
 stb
 stb
-uAa
-uAa
+stb
+stb
 hHl
 hHl
 jwd

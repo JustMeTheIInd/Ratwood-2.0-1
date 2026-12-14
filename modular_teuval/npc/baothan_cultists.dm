@@ -207,9 +207,10 @@
 	. = ..()
 
 /datum/outfit/job/roguetown/human/species/demihuman/bcultist/pre_equip(mob/living/carbon/human/H)
-	armor = /obj/item/clothing/suit/roguetown/armor/leather/bikini
 	if(prob(20))
 		armor = /obj/item/clothing/suit/roguetown/armor/leather/studded/bikini
+	else
+		armor = /obj/item/clothing/suit/roguetown/armor/leather/bikini
 	shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/bikini
 	pants = /obj/item/clothing/under/roguetown/chainlegs/skirt
 	if(prob(20))
@@ -241,10 +242,12 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 4, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 4, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 4, TRUE)
-	r_hand = /obj/item/rogueweapon/whip
-	if(prob(30))
-		r_hand = /obj/item/rogueweapon/flail
-	if(prob(20))
-		r_hand = /obj/item/rogueweapon/flail/sflail
+	switch(rand(1, 100))
+		if(1 to 20)
+			r_hand = /obj/item/rogueweapon/flail/sflail
+		if(21 to 44)
+			r_hand = /obj/item/rogueweapon/flail
+		if(45 to 100)
+			r_hand = /obj/item/rogueweapon/whip
 	if(prob(90))
 		l_hand = /obj/item/rogueweapon/shield/buckler

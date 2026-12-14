@@ -1,5 +1,5 @@
 /datum/job/roguetown/manorkeeper
-	title = "Caretaker"
+	title = "Manor Caretaker"
 	flag = MANORKEEPER
 	department_flag = INQUISITION
 	faction = "Station"
@@ -7,7 +7,7 @@
 	spawn_positions = 1
 	allowed_races = RACES_ALL_KINDS
 	allowed_patrons = list(/datum/patron/old_god) //Requires your character's patron to be Psydon. This role is explicitly designed to be played by Psydonites, only, and almost everything they have - down to the equipment and statblock - is rooted in Psydonism. Do NOT make this accessable to other faiths, unless you go through the efforts of redesigning it from the ground up.
-	tutorial = "Chores, Errands, Prayer. To some other, maybe such lyfe would prove unfathomaly boring, You are not one to complain, You never did. You may not be a warrior of silver and steel, or a faithful Absolutionist of the pain and death, Discounting such foolish considerations, you always remained steadfast in your particular duty to the Holy Orthodoxy - The preparing of meals, the mopping of floors, the dusting of ancient, holy tomes.. In the end, such work matters too, ensuring the Warriors of Faith remain clean, well-fed and cared for is your task. And you are certain that HE sees it the very same way as you do."
+	tutorial = "Chores, Errands, Prayer. To some other, maybe such lyfe would prove unfathomaly boring, You are not one to complain, You never did. You may not be a warrior of silver and steel, or a faithful Absolutionist of pain and death, Discounting such foolish considerations, you always remained steadfast in your particular duty to the Holy Orthodoxy - The preparing of meals, the mopping of floors, the dusting of ancient, holy tomes.. In the end, such work matters too, ensuring the Warriors of Faith remain clean, well-fed and cared for is your task. And you are certain that HE sees it the very same way as you do."
 	selection_color = JCOLOR_INQUISITION
 	outfit = null
 	outfit_female = null
@@ -27,8 +27,8 @@
 	)
 
 /datum/advclass/manorkeeper/butler
-	name = "Butler" // Yeah I am ripping off Alfred Pennyworth. What about it?
-	tutorial = "You come from a grand and prestigious blood-lyne of Butlers. Your fathers and fore-fathers serving with respect, loyalty and faith. And your most extra-ordinare and steadfast commitment to your assigned task granted you an ability most unheard of - You were selected as the Custodian for one of the Holy Missions of the Blessed Inquisition. You serve with duty, care and obedience, attending to your countless tasks throughout the week. Whether that be mopping the floors, prepraring the Inquisitor's coffee or- blowing a hand-sized hole through the chest of any foolish idiot willing to intrude upon the grounds of the Manor..."
+	name = "Butler" // Alfred Pennyworth.
+	tutorial = "You come from a grand and prestigious blood-lyne of Butlers. Your fathers and fore-fathers serving with respect, loyalty and faith. And your most extra-ordinare and steadfast commitment to your assigned task granted you an ability most unheard of - You were selected as the Custodian for one of the Holy Missions of the Blessed Inquisition. You serve with duty, care and obedience, attending to your countless tasks throughout the week. Whether that be mopping the floors, prepraring the Inquisitor's coffee or- blowing a hand-sized hole through the chest of any foolish idiot willing to intrude upon the blessed grounds of the Manor..."
 	subclass_stats = list(
 		STATKEY_SPD = 2 
 		STATKEY_PER = 1

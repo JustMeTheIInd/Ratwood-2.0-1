@@ -91,3 +91,14 @@ obj/item/paper/teuval/lore
 
 /obj/item/clothing/neck/roguetown/coif/heavypadding/inq
 	color = "#a32121"
+
+/// purple-colored surocoat and mask, for the Freehold dungeon NPCs.
+
+/obj/item/clothing/mask/rogue/ragmask/purple
+	color = "#60337a"
+
+/obj/item/clothing/cloak/stabard/purple
+	color = "#60337a"
+
+/obj/item/clothing/cloak/tabard/purple
+	color = "#60337a"

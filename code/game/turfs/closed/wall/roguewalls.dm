@@ -48,7 +48,7 @@
 /turf/closed/wall/mineral/rogue/stone/defensive_wall
 	name = "reinforced stone wall"
 	desc = "A dense stone wall, meticolously crafted and constructed as to resist any attempts at breaching it. Lacking a specifically-built Cannon, you won't be able to do much."
-	explosion_damage_multiplier = 0.2
+	explosion_damage_multiplier = 0.05
 	max_integrity = 7500
 
 /turf/closed/wall/mineral/rogue/stone/turf_destruction()

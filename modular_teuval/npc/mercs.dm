@@ -77,27 +77,33 @@
 /datum/outfit/job/roguetown/human/species/human/northern/merc/pre_equip(mob/living/carbon/human/H)
 	wrists = /obj/item/clothing/wrists/roguetown/bracers
 	armor = /obj/item/clothing/suit/roguetown/armor/plate/half
-	shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy/grenzelhoft
-	gloves = /obj/item/clothing/gloves/roguetown/angle/grenzelgloves
 	if(prob(30))
 		gloves = /obj/item/clothing/gloves/roguetown/plate
+	else
+		gloves = /obj/item/clothing/gloves/roguetown/angle/grenzelgloves
 	if(prob(30))
 		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson
+	else
+		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy/grenzelhoft
 	pants = /obj/item/clothing/under/roguetown/heavy_leather_pants/grenzelpants
-	neck = /obj/item/clothing/neck/roguetown/gorget/steel
 	if(prob(20))
 		neck = null
-	mask = /obj/item/clothing/mask/rogue/facemask/steel
+	else
+		neck = /obj/item/clothing/neck/roguetown/gorget/steel
 	if(prob(20))
 		mask = null
-	head = /obj/item/clothing/head/roguetown/grenzelhofthat
-	if(prob(15))
-		head = /obj/item/clothing/head/roguetown/helmet/bascinet/etruscan/grenzelhoft
+	else
+		mask = /obj/item/clothing/mask/rogue/facemask/steel
 	if(prob(15))
 		head = /obj/item/clothing/head/roguetown/helmet/sallet/grenzelhoft
-	shoes = /obj/item/clothing/shoes/roguetown/boots/grenzelhoft
+	else if(prob(15))
+		head = /obj/item/clothing/head/roguetown/helmet/bascinet/etruscan/grenzelhoft
+	else
+		head = /obj/item/clothing/head/roguetown/grenzelhofthat
 	if(prob(30))
 		shoes = /obj/item/clothing/shoes/roguetown/boots/armor
+	else
+		shoes = /obj/item/clothing/shoes/roguetown/boots/grenzelhoft
 	belt = /obj/item/storage/belt/rogue/leather/black // Style, Ser.
 	beltl = null
 	switch(rand(1, 100))
@@ -111,12 +117,12 @@
 			beltr = /obj/item/storage/belt/rogue/pouch/treasure/lucky
 	if(prob(2))
 		id = /obj/item/clothing/ring/gold
-	H.STASTR = 17
-	H.STASPD = 13
-	H.STACON = 16
-	H.STAWIL = 16
-	H.STAPER = 14
-	H.STAINT = 14 // This statpack is better than the 'deranged knight' miniboss. This is because the STRONGEST ASCENDANT FOOL HAS NOT EVEN A CHANCE AGAINST THE WEAKEST SON OF GRENZELHOFT!!!
+	H.STASTR = 15
+	H.STASPD = 12
+	H.STACON = 14
+	H.STAWIL = 14
+	H.STAPER = 12
+	H.STAINT = 12 // This statpack is better than the 'deranged knight' miniboss. This is because the STRONGEST ASCENDANT FOOL HAS NOT EVEN A CHANCE AGAINST THE WEAKEST SON OF GRENZELHOFT!!!
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
 	H.facial_hair_color = H.hair_color
@@ -135,21 +141,27 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/sword/sabre
-	else
-		r_hand = /obj/item/rogueweapon/sword/long
-		l_hand = /obj/item/rogueweapon/shield/tower/metal
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/mace/steel
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(40))
-		r_hand = /obj/item/rogueweapon/greatsword/grenz
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/stoneaxe/battle
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(20))
-		r_hand = /obj/item/rogueweapon/halberd
+	switch(rand(1, 100))
+		if(1 to 20)
+			r_hand = /obj/item/rogueweapon/halberd
+		if(21 to 28)
+			r_hand = /obj/item/rogueweapon/stoneaxe/battle
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(29 to 57)
+			r_hand = /obj/item/rogueweapon/greatsword/grenz
+		if(58 to 61)
+			r_hand = /obj/item/rogueweapon/mace/steel
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(61 to 80)
+			r_hand = /obj/item/rogueweapon/sword/sabre
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(81 to 98)
+			r_hand = /obj/item/rogueweapon/mace/warhammer/steel
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(99 to 100)
+			r_hand = /obj/item/rogueweapon/sword/sabre/dec
+			H.adjust_skillrank(/datum/skill/combat/swords, 5, TRUE)
+
 
 
 
@@ -229,16 +241,19 @@
 
 /datum/outfit/job/roguetown/human/species/human/northern/merc/crewmember/pre_equip(mob/living/carbon/human/H)
 	wrists = /obj/item/clothing/wrists/roguetown/bracers/leather
-	shirt = /obj/item/clothing/suit/roguetown/shirt/undershirt/red
-	gloves = /obj/item/clothing/gloves/roguetown/leather
 	if(prob(30))
 		gloves = /obj/item/clothing/gloves/roguetown/leather/black
+	else
+		gloves = /obj/item/clothing/gloves/roguetown/leather
 	if(prob(30))
 		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson
+	else
+		shirt = /obj/item/clothing/suit/roguetown/shirt/undershirt/red
 	pants = /obj/item/clothing/under/roguetown/trou/leather/explorer
-	head = /obj/item/clothing/head/roguetown/roguehood/black
 	if(prob(15))
 		head = /obj/item/clothing/head/roguetown/turban/red
+	else
+		head = /obj/item/clothing/head/roguetown/roguehood/black
 	shoes = /obj/item/clothing/shoes/roguetown/boots/grenzelhoft
 	belt = /obj/item/storage/belt/rogue/leather/black // Style, Ser.
 	beltl = null
@@ -251,13 +266,11 @@
 			beltr = /obj/item/storage/belt/rogue/pouch/medicine
 		if (96 to 100)
 			beltr = /obj/item/storage/belt/rogue/pouch/treasure/lucky
-	if(prob(2))
-		id = /obj/item/clothing/ring/gold
-	H.STASTR = 11
+	H.STASTR = 10
 	H.STASPD = 9
 	H.STACON = 9
 	H.STAWIL = 9
-	H.STAPER = 10
+	H.STAPER = 9
 	H.STAINT = 11 
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
@@ -277,12 +290,14 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/sword/sabre/iron
-	else if(prob(25))
-		r_hand = /obj/item/rogueweapon/mace/cudgel
-	else if(prob(25))
-		r_hand = /obj/item/rogueweapon/huntingknife/idagger
+	switch(rand(1, 100))
+		if(1 to 50)
+			r_hand = /obj/item/rogueweapon/sword/sabre/iron
+		if(51 to 85)
+			r_hand = /obj/item/rogueweapon/mace/cudgel
+		if(85 to 100)
+			r_hand = /obj/item/rogueweapon/huntingknife/idagger
+		
 
 
 
@@ -295,8 +310,8 @@
 	faction = list("viking", "station")
 	ambushable = FALSE
 	dodgetime = 30
-	flee_in_pain = TRUE
-	d_intent = INTENT_PARRY
+	flee_in_pain = FALSE
+	d_intent = INTENT_DODGE
 	possible_rmb_intents = list(
 		/datum/rmb_intent/feint,\
 		/datum/rmb_intent/aimed,\
@@ -335,10 +350,10 @@
 	ADD_TRAIT(src, TRAIT_NOHUNGER, TRAIT_GENERIC)
 	ADD_TRAIT(src, TRAIT_LEECHIMMUNE, INNATE_TRAIT)
 	ADD_TRAIT(src, TRAIT_BREADY, TRAIT_GENERIC)
-	ADD_TRAIT(src, TRAIT_MEDIUMARMOR, TRAIT_GENERIC)
-	ADD_TRAIT(src, TRAIT_DODGEEXPERT, TRAIT_GENERIC) /// Hitler Combo.
-	ADD_TRAIT(src, TRAIT_CRITICAL_RESISTANCE, TRAIT_GENERIC)
 	ADD_TRAIT(src, TRAIT_NOPAIN, TRAIT_GENERIC)
+	ADD_TRAIT(src, TRAIT_GRABIMMUNE, TRAIT_GENERIC)
+	ADD_TRAIT(src, TRAIT_STEELHEARTED, TRAIT_GENERIC)
+	add_TRAIT(src, TRAIT_MEDIUMARMOR, TRAIT_GENERIC)
 	equipOutfit(new /datum/outfit/job/roguetown/human/species/human/northern/merc/shipcaptain)
 	var/obj/item/organ/eyes/organ_eyes = getorgan(/obj/item/organ/eyes)
 	if(organ_eyes)
@@ -399,7 +414,7 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 4, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	H.adjust_skillrank(/datum/skill/misc/athletics, 5, TRUE)
+	H.adjust_skillrank(/datum/skill/misc/athletics, 6, TRUE)
 	r_hand = /obj/item/rogueweapon/sword/rapier/dec
 
 

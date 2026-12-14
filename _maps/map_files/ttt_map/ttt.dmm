@@ -3163,6 +3163,10 @@
 	},
 /turf/open/floor/rogue/dirt/road,
 /area/rogue)
+"cbc" = (
+/obj/item/rogueweapon/flail/peasantwarflail/stalker,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "cbe" = (
 /obj/structure/stairs/stone{
 	dir = 4
@@ -3825,6 +3829,10 @@
 	opacity = 1
 	},
 /obj/structure/bars/grille,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"cCF" = (
+/obj/item/rogueweapon/woodstaff/militia,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "cCH" = (
@@ -7240,6 +7248,10 @@
 "eYg" = (
 /obj/machinery/light/rogue/candle/blue/l,
 /turf/open/floor/rogue/dirt/road,
+/area/rogue)
+"eYr" = (
+/obj/item/rogueweapon/sword/sabre/elf,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "eYz" = (
 /obj/structure/table/wood,
@@ -12519,6 +12531,10 @@
 	},
 /turf/open/floor/rogue/grass,
 /area/rogue)
+"iti" = (
+/obj/item/rogueweapon/sword/sabre/dec,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "itv" = (
 /obj/structure/fluff/railing/border{
 	dir = 9
@@ -14084,6 +14100,10 @@
 	},
 /obj/structure/curtain/black,
 /obj/structure/bars/grille,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
+"juJ" = (
+/obj/item/clothing/mask/rogue/ragmask,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "juU" = (
@@ -22530,6 +22550,10 @@
 /obj/item/flint,
 /turf/open/floor/rogue/tile/bfloorz,
 /area/rogue)
+"puq" = (
+/obj/item/clothing/cloak/tabard,
+/turf/open/floor/rogue/concrete,
+/area/rogue)
 "puU" = (
 /obj/structure/chair/bench/coucha/r{
 	pixel_y = 15
@@ -30560,6 +30584,7 @@
 /area/rogue)
 "uZJ" = (
 /obj/item/clothing/head/roguetown/helmet/heavy/ravox_visor,
+/obj/item/rogueweapon/sword/sabre/dec,
 /turf/open/floor/rogue/concrete,
 /area/rogue)
 "uZP" = (
@@ -30614,6 +30639,10 @@
 	opacity = 1
 	},
 /turf/closed,
+/area/rogue)
+"vbw" = (
+/obj/item/clothing/cloak/stabard,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "vby" = (
 /obj/structure/fluff/railing/border,
@@ -32036,6 +32065,10 @@
 	icon_state = "borderfall"
 	},
 /turf/open/floor/rogue/tile/masonic,
+/area/rogue)
+"vVU" = (
+/obj/item/rogueweapon/sword/falchion/militia,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "vWe" = (
 /obj/machinery/light/rogue/firebowl/church/off,
@@ -35081,6 +35114,10 @@
 	pixel_y = -6
 	},
 /turf/open/transparent/openspace,
+/area/rogue)
+"xWL" = (
+/obj/item/rogueweapon/flail/peasantwarflail/silver,
+/turf/open/floor/rogue/concrete,
 /area/rogue)
 "xXd" = (
 /obj/item/clothing/suit/roguetown/armor/gambeson,
@@ -85137,7 +85174,7 @@ sFN
 lFa
 xXd
 bVC
-lFa
+juJ
 lFa
 lFa
 lFa
@@ -85997,11 +86034,11 @@ lFa
 oFY
 xXd
 fFe
-lFa
+gVc
 cuB
 jFb
-lFa
-lFa
+puq
+vbw
 lFa
 lFa
 lFa
@@ -88156,9 +88193,9 @@ lFa
 bSl
 tUj
 lFa
-lFa
-lFa
-lFa
+cCF
+pDI
+vVU
 lFa
 lFa
 lFa
@@ -88588,7 +88625,7 @@ lFa
 lFa
 lFa
 lFa
-lFa
+xWL
 lFa
 lFa
 lFa
@@ -89021,7 +89058,7 @@ lFa
 lFa
 lFa
 lFa
-lFa
+cbc
 lFa
 lFa
 lFa
@@ -89449,8 +89486,8 @@ lFa
 lFa
 lFa
 lFa
-lFa
-lFa
+eYr
+iti
 lFa
 lFa
 lFa

@@ -89,14 +89,15 @@ GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines
 	if(prob(50))
 		mask = /obj/item/clothing/mask/rogue/ragmask/red
 	armor = /obj/item/clothing/suit/roguetown/armor/leather
-	shirt = /obj/item/clothing/suit/roguetown/shirt/undershirt/vagrant
 	if(prob(50))
 		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/light
+	else
+		shirt = /obj/item/clothing/suit/roguetown/shirt/undershirt/vagrant
 	pants = /obj/item/clothing/under/roguetown/trou/leather
-	if(prob(50))
-		head = /obj/item/clothing/head/roguetown/helmet/leather
 	if(prob(30))
 		head = /obj/item/clothing/head/roguetown/helmet/leather/volfhelm
+	else if(prob(50))
+		head = /obj/item/clothing/head/roguetown/helmet/leather
 	if(prob(70))
 		neck = /obj/item/clothing/neck/roguetown/coif
 	gloves = /obj/item/clothing/gloves/roguetown/leather
@@ -121,23 +122,24 @@ GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines
 	H.STAWIL = 13
 	H.STAPER = 10
 	H.STAINT = 10
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/sword/short/iron
-	else
-		r_hand = /obj/item/rogueweapon/mace/cudgel
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/sword/falchion/militia
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/sword/short/messer/iron
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/stoneaxe/handaxe
-	if(prob(20))
-		r_hand = /obj/item/rogueweapon/pick/militia
-	if(prob(25))
-		l_hand = /obj/item/rogueweapon/shield/wood
-	if(prob(10))
-		l_hand = /obj/item/rogueweapon/huntingknife/idagger
-		l_hand = /obj/item/rogueweapon/huntingknife/idagger
+	switch(rand(1, 100))
+		if(1 to 20)
+			r_hand = /obj/item/rogueweapon/pick/militia
+		if(21 to 28)
+			r_hand = /obj/item/rogueweapon/stoneaxe/handaxe
+		if(29 to 35)
+			r_hand = /obj/item/rogueweapon/sword/short/messer/iron
+		if(36 to 42)
+			r_hand = /obj/item/rogueweapon/sword/falchion/militia
+		if(43 to 71)
+			r_hand = /obj/item/rogueweapon/sword/short/iron
+		if(72 to 100)
+			r_hand = /obj/item/rogueweapon/mace/cudgel
+	switch(rand(1, 100))
+		if(1 to 10)
+			l_hand = /obj/item/rogueweapon/huntingknife/idagger
+		if(11 to 33)
+			l_hand = /obj/item/rogueweapon/shield/wood
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
 	H.facial_hair_color = H.hair_color
@@ -225,30 +227,33 @@ GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines
 	wrists = /obj/item/clothing/wrists/roguetown/bracers/leather
 	if(prob(50))
 		mask = /obj/item/clothing/mask/rogue/ragmask/black
-	armor = /obj/item/clothing/suit/roguetown/armor/plate/half/iron
-	if(prob(50))
-		armor = /obj/item/clothing/suit/roguetown/armor/leather/heavy
 	if(prob(50))
 		armor = /obj/item/clothing/suit/roguetown/armor/brigandine/light
-	if(prob(25))
-		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/iron
+	else if(prob(50))
+		armor = /obj/item/clothing/suit/roguetown/armor/leather/heavy
+	else
+		armor = /obj/item/clothing/suit/roguetown/armor/plate/half/iron
 	if(prob(50))
 		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron
+	else if(prob(25))
+		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/iron
 	pants = /obj/item/clothing/under/roguetown/chainlegs/iron
 	if(prob(50))
 		pants = /obj/item/clothing/under/roguetown/splintlegs/iron
-	head = /obj/item/clothing/head/roguetown/helmet/kettle/iron
-	if(prob(30))
-		head = /obj/item/clothing/head/roguetown/helmet/leather/armorhood/advanced
-	if(prob(50))
-		head = /obj/item/clothing/head/roguetown/helmet/sallet/iron
 	if(prob(30))
 		head = /obj/item/clothing/head/roguetown/helmet/sallet/visored/iron
-	neck = /obj/item/clothing/neck/roguetown/coif/padded
-	if(prob(70))
-		neck = /obj/item/clothing/neck/roguetown/chaincoif/iron
+	else if(prob(50))
+		head = /obj/item/clothing/head/roguetown/helmet/sallet/iron
+	else if(prob(30))
+		head = /obj/item/clothing/head/roguetown/helmet/leather/armorhood/advanced
+	else
+		head = /obj/item/clothing/head/roguetown/helmet/kettle/iron
 	if(prob(30))
 		neck = /obj/item/clothing/neck/roguetown/bevor/iron
+	else if(prob(70))
+		neck = /obj/item/clothing/neck/roguetown/chaincoif/iron
+	else
+		neck = /obj/item/clothing/neck/roguetown/coif/padded
 	gloves = /obj/item/clothing/gloves/roguetown/leather
 	belt = /obj/item/storage/belt/rogue/leather
 	shoes = /obj/item/clothing/shoes/roguetown/boots/leather/reinforced
@@ -271,12 +276,6 @@ GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines
 	H.STAWIL = 14
 	H.STAPER = 10
 	H.STAINT = 10
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/sword/short/iron
-	if(prob(25))
-		r_hand = /obj/item/rogueweapon/sword/sabre/iron
-	if(prob(10))
-		r_hand = /obj/item/rogueweapon/sword/short/messer/iron
 	if(prob(25))
 		r_hand = /obj/item/rogueweapon/mace/warhammer
 	else
@@ -373,31 +372,35 @@ GLOBAL_LIST_INIT(brigand_aggro, world.file2list("strings/rt/highwaymanaggrolines
 
 /datum/outfit/job/roguetown/human/species/human/northern/brigand/high/pre_equip(mob/living/carbon/human/H)
 	mask = /obj/item/clothing/mask/rogue/facemask
-	head = /obj/item/clothing/head/roguetown/helmet/sallet/visored/iron
 	if(prob(30))
 		head = /obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron
+	else
+		head = /obj/item/clothing/head/roguetown/helmet/sallet/visored/iron
 	neck = /obj/item/clothing/neck/roguetown/chaincoif/iron
 	cloak = /obj/item/clothing/cloak/stabard/black
 	if(prob(30))
-		neck = /obj/item/clothing/neck/roguetown/chaincoif/full
-	if(prob(30))
 		neck = /obj/item/clothing/neck/roguetown/coif/heavypadding
-	armor = /obj/item/clothing/suit/roguetown/armor/brigandine
-	if(prob(50))
-		armor = /obj/item/clothing/suit/roguetown/armor/plate/iron
+	else if(prob(30))
+		neck = /obj/item/clothing/neck/roguetown/chaincoif/full
 	if(prob(10))
 		armor = /obj/item/clothing/suit/roguetown/armor/plate/full/iron // - KNIGHT OF MATTHIOS...
-	shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron
-	if(prob(20))
-		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk
+	else if(prob(50))
+		armor = /obj/item/clothing/suit/roguetown/armor/plate/iron
+	else
+		armor = /obj/item/clothing/suit/roguetown/armor/brigandine
 	if(prob(50))
 		shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy
+	else if(prob(20))
+		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk
+	else
+		shirt = /obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron
 	wrists = /obj/item/clothing/wrists/roguetown/bracers/iron
 	gloves = /obj/item/clothing/gloves/roguetown/chain/iron
 	shoes = /obj/item/clothing/shoes/roguetown/boots/armor/iron
-	pants = /obj/item/clothing/under/roguetown/platelegs/iron
 	if(prob(50))
 		pants = /obj/item/clothing/under/roguetown/splintlegs/iron
+	else
+		pants = /obj/item/clothing/under/roguetown/platelegs/iron
 	H.STASTR = 15 
 	H.STASPD = 11
 	H.STACON = 15 

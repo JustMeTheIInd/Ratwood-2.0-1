@@ -130,16 +130,17 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 	else if(prob(25))
 		cloak = /obj/item/clothing/cloak/templar/noc
 		shirt = /obj/item/clothing/suit/roguetown/shirt/robe/noc
-	if(prob(25))
-		r_hand = /obj/item/rogueweapon/sword/iron
-		l_hand = /obj/item/rogueweapon/shield/iron
-	else if(prob(25))
-		r_hand = /obj/item/rogueweapon/eaglebeak/lucerne
-	else if(prob(25))
-		r_hand = /obj/item/rogueweapon/greatsword/iron
-	else if(prob(25))
-		r_hand = /obj/item/rogueweapon/mace
-		l_hand = /obj/item/rogueweapon/shield/iron
+	switch(rand(1, 100))
+		if(1 to 25)
+			r_hand = /obj/item/rogueweapon/sword/iron
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(26 to 44)
+			r_hand = /obj/item/rogueweapon/eaglebeak/lucerne
+		if(45 to 58)
+			r_hand = /obj/item/rogueweapon/greatsword/iron
+		if(59 to 68)
+			r_hand = /obj/item/rogueweapon/mace
+			l_hand = /obj/item/rogueweapon/shield/iron
 
 /mob/living/carbon/human/species/human/northern/mad_templar/knight
 	aggressive=1
@@ -193,28 +194,31 @@ GLOBAL_LIST_INIT(mad_templar_aggro, world.file2list("strings/rt/madtemplaraggrol
 	wrists = /obj/item/clothing/wrists/roguetown/bracers
 	shoes = /obj/item/clothing/shoes/roguetown/boots/armor
 	neck = /obj/item/clothing/neck/roguetown/gorget/steel
-	head = /obj/item/clothing/head/roguetown/helmet/heavy/knight/armet
-	if(prob(25))
-		head = /obj/item/clothing/head/roguetown/helmet/heavy/bucket
-	if(prob(25))
-		head = /obj/item/clothing/head/roguetown/helmet/heavy/knight
 	if(prob(25))
 		head = /obj/item/clothing/head/roguetown/helmet/heavy/ravox_visor
-	armor = /obj/item/clothing/suit/roguetown/armor/plate/half
-	if(prob(25))
-		armor = /obj/item/clothing/suit/roguetown/armor/plate
-	if(prob(25))
-		armor = /obj/item/clothing/suit/roguetown/armor/plate/fluted
+	else if(prob(25))
+		head = /obj/item/clothing/head/roguetown/helmet/heavy/knight
+	else if(prob(25))
+		head = /obj/item/clothing/head/roguetown/helmet/heavy/bucket
+	else
+		head = /obj/item/clothing/head/roguetown/helmet/heavy/knight/armet
 	if(prob(10))
 		armor = /obj/item/clothing/suit/roguetown/armor/plate/full/fluted
+	else if(prob(25))
+		armor = /obj/item/clothing/suit/roguetown/armor/plate/fluted
+	else if(prob(25))
+		armor = /obj/item/clothing/suit/roguetown/armor/plate
+	else
+		armor = /obj/item/clothing/suit/roguetown/armor/plate/half
 	pants = /obj/item/clothing/under/roguetown/platelegs
 	cloak = /obj/item/clothing/cloak/templar/ravox
 	shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy
 	belt = /obj/item/storage/belt/rogue/leather/steel
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/sword/long
-		l_hand = /obj/item/rogueweapon/shield/tower/metal
-	else if(prob(50))
-		r_hand = /obj/item/rogueweapon/mace/goden/steel
-	else if(prob(50))
-		r_hand = /obj/item/rogueweapon/halberd
+	switch(rand(1, 100))
+		if(1 to 50)
+			r_hand = /obj/item/rogueweapon/sword/long
+			l_hand = /obj/item/rogueweapon/shield/tower/metal
+		if(51 to 75)
+			r_hand = /obj/item/rogueweapon/mace/goden/steel
+		if(76 to 88)
+			r_hand = /obj/item/rogueweapon/halberd

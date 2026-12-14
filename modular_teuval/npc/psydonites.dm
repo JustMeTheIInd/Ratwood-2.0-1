@@ -124,15 +124,16 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	if(prob(50))
-		r_hand = /obj/item/rogueweapon/mace/cudgel/psy/old
-	if(prob(25))
-		r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
-		l_hand = /obj/item/rogueweapon/shield/tower
-	if(prob(25))
-		r_hand = /obj/item/rogueweapon/whip
-	if(prob(25))
-		r_hand = /obj/item/rogueweapon/flail/sflail/psyflail/old
+	switch(rand(1, 100))
+		if(1 to 25)
+			r_hand = /obj/item/rogueweapon/flail/sflail/psyflail/old
+		if(26 to 44)
+			r_hand = /obj/item/rogueweapon/whip
+		if(45 to 58)
+			r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
+			l_hand = /obj/item/rogueweapon/shield/tower
+		if(59 to 79)
+			r_hand = /obj/item/rogueweapon/mace/cudgel/psy/old
 
 
 
@@ -154,7 +155,7 @@
 		/datum/rmb_intent/weak
 	)
 
-/mob/living/carbon/human/species/human/northern/psydonite/med/after_creation()
+/mob/living/carbon/human/species/human/northern/psydonite/high/after_creation()
 	..()
 	job = "Orthodoxist-At-Arms"
 	ADD_TRAIT(src, TRAIT_NOMOOD, TRAIT_GENERIC)
@@ -170,7 +171,7 @@
 	update_hair()
 	update_body()
 
-/mob/living/carbon/human/species/human/northern/psydonite/med/npc_idle()
+/mob/living/carbon/human/species/human/northern/psydonite/high/npc_idle()
 	if(m_intent == MOVE_INTENT_SNEAK)
 		return
 	if(world.time < next_idle)
@@ -186,35 +187,30 @@
 	if(!wander && prob(10))
 		face_atom(get_step(src,pick(GLOB.cardinals)))
 
-/mob/living/carbon/human/species/human/northern/psydonite/med/handle_combat()
+/mob/living/carbon/human/species/human/northern/psydonite/high/handle_combat()
 	if(mode == NPC_AI_HUNT)
 		if(prob(2)) // do not make this big or else they NEVER SHUT UP
 			emote("laugh")
 	. = ..()
 
-/datum/outfit/job/roguetown/human/species/human/northern/psydonite/med/pre_equip(mob/living/carbon/human/H)
+/datum/outfit/job/roguetown/human/species/human/northern/psydonite/high/pre_equip(mob/living/carbon/human/H)
 	mask = /obj/item/clothing/mask/rogue/facemask/psydonmask
-	if(prob(50))
-		neck = /obj/item/clothing/neck/roguetown/coif/heavypadding
-	else 
-		neck = /obj/item/clothing/neck/roguetown/chaincoif/full/black
-	wrists = /obj/item/clothing/wrists/roguetown/bracers/iron
+	neck = /obj/item/clothing/neck/roguetown/coif/heavypadding
+	wrists = /obj/item/clothing/wrists/roguetown/bracers
 	gloves = /obj/item/clothing/gloves/roguetown/chain/psydon
 	shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan/inq // same as otavan gambeson, which is the same as a normal, padded gambeson.
 	cloak = /obj/item/clothing/cloak/psydontabard
-	if(prob(40))
-		armor = /obj/item/clothing/suit/roguetown/armor/plate/half
-	else
-		armor = /obj/item/clothing/suit/roguetown/armor/plate/half/fluted
+	armor = /obj/item/clothing/suit/roguetown/armor/plate/half/fluted
 	shoes = /obj/item/clothing/shoes/roguetown/boots/otavan/inqboots
 	pants = /obj/item/clothing/under/roguetown/chainlegs
 	belt = /obj/item/storage/belt/rogue/leather/black
-	H.STASTR = 12
-	H.STASPD = 10
+	helmet = /obj/item/clothing/head/roguetown/helmet/heavy/psybucket
+	H.STASTR = 13
+	H.STASPD = 11
 	H.STACON = 14
 	H.STAWIL = 14
 	H.STAPER = 11
-	H.STAINT = 10
+	H.STAINT = 11
 	H.eye_color = "27becc"
 	H.hair_color = "61310f"
 	H.facial_hair_color = H.hair_color
@@ -233,17 +229,18 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	if(prob(33))
-		r_hand = /obj/item/rogueweapon/spear/psyspear/old
-	if(prob(16))
-		r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(15))
-		r_hand = /obj/item/rogueweapon/whip/psywhip_lesser/old
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(33))
-		r_hand = /obj/item/rogueweapon/sword/long/oldpsysword
-		l_hand = /obj/item/rogueweapon/shield/iron
+	switch(rand(1, 100))
+		if(1 to 33)
+			r_hand = /obj/item/rogueweapon/sword/long/oldpsysword
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(34 to 43)
+			r_hand = /obj/item/rogueweapon/whip/psywhip_lesser/old
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(44 to 52)
+			r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(53 to 68)
+			r_hand = /obj/item/rogueweapon/spear/psyspear/old
 
 
 /mob/living/carbon/human/species/human/northern/psydonite/med/after_creation()
@@ -294,11 +291,9 @@
 	gloves = /obj/item/clothing/gloves/roguetown/chain/psydon
 	shirt = /obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan/inq // same as otavan gambeson, which is the same as a normal, padded gambeson.
 	cloak = /obj/item/clothing/cloak/psydontabard
-	if(prob(50))
-		head = /obj/item/clothing/head/roguetown/helmet/heavy/psybucket/old
 	if(prob(25))
 		head = /obj/item/clothing/head/roguetown/helmet/heavy/psydonbarbute/old
-	if(prob(25))
+	else 
 		head = /obj/item/clothing/head/roguetown/helmet/heavy/psysallet/old
 	if(prob(40))
 		armor = /obj/item/clothing/suit/roguetown/armor/plate/half
@@ -331,17 +326,18 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 5, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 5, TRUE)
-	if(prob(33))
-		r_hand = /obj/item/rogueweapon/spear/psyspear/old
-	if(prob(16))
-		r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(15))
-		r_hand = /obj/item/rogueweapon/whip/psywhip_lesser/old
-		l_hand = /obj/item/rogueweapon/shield/iron
-	if(prob(33))
-		r_hand = /obj/item/rogueweapon/sword/long/oldpsysword
-		l_hand = /obj/item/rogueweapon/shield/iron
+	switch(rand(1, 100))
+		if(1 to 33)
+			r_hand = /obj/item/rogueweapon/sword/long/oldpsysword
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(34 to 43)
+			r_hand = /obj/item/rogueweapon/whip/psywhip_lesser/old
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(44 to 52)
+			r_hand = /obj/item/rogueweapon/stoneaxe/battle/psyaxe/old
+			l_hand = /obj/item/rogueweapon/shield/iron
+		if(53 to 68)
+			r_hand = /obj/item/rogueweapon/spear/psyspear/old
 
 
 

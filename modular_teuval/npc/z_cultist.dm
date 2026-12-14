@@ -108,8 +108,10 @@
 	H.adjust_skillrank(/datum/skill/combat/wrestling, 3, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/swimming, 4, TRUE)
 	H.adjust_skillrank(/datum/skill/misc/climbing, 4, TRUE)
-	r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel/ancient
-	if(prob(40))
-		r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel
-	if(prob(1))
-		r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel/dirk
+	switch(rand(1, 100))
+		if(1)
+			r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel/dirk
+		if(2 to 41)
+			r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel
+		if(42 to 100)
+			r_hand = /obj/item/rogueweapon/huntingknife/idagger/steel/ancient

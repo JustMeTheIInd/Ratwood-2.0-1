@@ -134,11 +134,12 @@ GLOBAL_LIST_EMPTY(personal_objective_minds)
 		/datum/ritual/transmutation/summonoutfit, /datum/ritual/transmutation/raiseshrine,
 		/datum/ritual/servantry/guidance,
 		/datum/ritual/servantry/sleepcurse, /datum/ritual/transmutation/silencerleech, /datum/ritual/transmutation/propaganda,
-		/datum/ritual/servantry/misfortune,
+		/datum/ritual/servantry/misfortune, /datum/ritual/servantry/offering,
 		)
 	var/zizo_points = 0
 	var/list/antag_setup_stats
 	var/antag_setup_trait
+	var/list/antag_setup_skills
 
 /datum/mind/New(key)
 	src.key = key
@@ -429,6 +430,7 @@ GLOBAL_LIST_EMPTY(personal_objective_minds)
 	SEND_SIGNAL(new_character, COMSIG_MOB_MIND_TRANSFERRED_INTO, old_current)
 	if(!isnull(old_current))
 		SEND_SIGNAL(old_current, COMSIG_MOB_MIND_TRANSFERRED_OUT_OF, current)
+	update_spawn_refund_indicator(old_current)
 
 /datum/mind/proc/set_death_time()
 	last_death = world.time
@@ -1163,6 +1165,7 @@ GLOBAL_LIST_EMPTY(personal_objective_minds)
 						var/path2item = user.mind.special_items[item]
 						user.mind.special_items -= item
 						var/obj/item/I = new path2item(user.loc)
+						user.mind.forfeit_spawn_triumph_refund(TRUE)
 
 						// Check if this is a loadout item and reduce armor if applicable
 						var/is_loadout_item = FALSE
@@ -1238,13 +1241,13 @@ GLOBAL_LIST_EMPTY(personal_objective_minds)
 						var/custom_name = user.client?.prefs.resolve_loadout_to_name(path2item)
 						if (custom_name)
 							I.original_name = I.name // Store original name before renaming
-							I.name = sanitize(custom_name)
+							I.name = sanitize(html_decode(custom_name))
 							// Log to game log
 							log_game("[key_name(user)] retrieved loadout item with custom name: '[custom_name]' (original: '[I.original_name]')")
 						// Apply custom description if set
 						var/custom_desc = user.client?.prefs.resolve_loadout_to_desc(path2item)
 						if (custom_desc)
-							I.desc = html_encode(custom_desc)
+							I.desc = html_encode(html_decode(custom_desc))
 
 						user.put_in_hands(I)
 
@@ -1276,6 +1279,11 @@ GLOBAL_LIST_EMPTY(personal_objective_minds)
 	var/max_majors = LAZYLEN(mage_aspect_config) ? mage_aspect_config["major"] : MAX_MAJOR_ASPECTS
 	var/max_minors = LAZYLEN(mage_aspect_config) ? mage_aspect_config["minor"] : MAX_MINOR_ASPECTS
 	var/has_mastery = LAZYLEN(mage_aspect_config) ? mage_aspect_config["mastery"] : FALSE
+	for(var/datum/magic_aspect/existing in list() + major_aspects + minor_aspects)
+		if(aspect.is_incompatible_with(existing.type)) // just to be safe we'll check again... in the mind!!
+			if(current)
+				to_chat(current, span_warning("[aspect.name] cannot be bound alongside [existing.name]."))
+			return FALSE
 	switch(aspect.aspect_type)
 		if(ASPECT_MAJOR)
 			if(LAZYLEN(major_aspects) >= max_majors)

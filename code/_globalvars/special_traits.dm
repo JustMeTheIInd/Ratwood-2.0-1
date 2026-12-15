@@ -24,12 +24,14 @@ GLOBAL_LIST_INIT(special_traits, build_special_traits())
 	if(!job)
 		// Apply the stuff if we dont have a job for some reason
 		apply_character_post_equipment(character, player)
+		character.mind?.start_spawn_triumph_refund()
 		return
 	if(length(job.advclass_cat_rolls))
 		// Dont apply the stuff, let adv class handler do it later
 		return
 	// Apply the stuff if we have a job that has no adv classes
 	apply_character_post_equipment(character, player)
+	character.mind?.start_spawn_triumph_refund()
 
 /proc/apply_character_post_equipment(mob/living/carbon/human/character, client/player)
 	if(!player)
@@ -90,6 +92,14 @@ GLOBAL_LIST_INIT(special_traits, build_special_traits())
 	if (!player.prefs)
 		return
 
+	if (character.job)
+		var/datum/job/players_job = SSjob.GetJob(character.job)
+		if(players_job && players_job.no_virtue)
+			// Virtues don't apply here at all, but a chosen limb replacement is worth a word.
+			player.prefs.virtue?.fits_or_warn(character)
+			player.prefs.virtuetwo?.fits_or_warn(character)
+			return
+
 	var/virtuous = FALSE
 	var/heretic = FALSE
 	if(istype(player.prefs.selected_patron, /datum/patron/inhumen))
@@ -110,6 +120,45 @@ GLOBAL_LIST_INIT(special_traits, build_special_traits())
 			apply_virtue(character, virtuetwo_type)
 		else
 			to_chat(character, "Incorrect Second Virtue parameters! (Heretic virtue on a non-heretic) It will not be applied.")
+
+// Quirks are paid for with quirk points first, then real TRIUMPH for any shortfall at two per point.
+// Skip a quirk if your untriumphant broke ass still can't afford it. Bank excess points for the roundend rebate.
+/proc/apply_prefs_quirks(mob/living/carbon/human/character, client/player)
+	if(!player)
+		player = character.client
+	if(isnull(player))
+		return
+	if(!player.prefs)
+		return
+
+	var/datum/job/job = SSjob.GetJob(character.job)
+	var/available_points = player.prefs.get_quirk_points_earned()
+	var/triumphs_spent = 0
+	for(var/datum/quirk/Q in player.prefs.quirks)
+		if(job && length(job.quirk_restrictions) && (Q.type in job.quirk_restrictions))
+			to_chat(character, span_warning("My duties as \a [character.job] leave no room for [Q.name]. It will not be applied."))
+			continue
+		var/conflicting_trait = Q.blocked_by_incompatible_traits(character)
+		if(conflicting_trait)
+			to_chat(character, span_warning("[Q.name] conflicts with [conflicting_trait], something I already have. It will not be applied."))
+			continue
+		if(!Q.fits_or_warn(character))
+			continue
+
+		if(available_points >= Q.point_cost)
+			available_points -= Q.point_cost
+		else
+			var/points_short = Q.point_cost - available_points
+			var/triumph_cost = points_short * 2
+			if(character.get_triumphs() < triumphs_spent + triumph_cost)
+				continue
+			triumphs_spent += triumph_cost
+			available_points = 0
+		apply_quirk(character, Q)
+
+	if(triumphs_spent)
+		character.spend_spawn_triumphs(triumphs_spent)
+	character.unspent_quirk_points = available_points
 
 /proc/apply_prefs_race_bonus(mob/living/carbon/human/character, client/player)
 	if (!player)

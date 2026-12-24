@@ -1,4 +1,4 @@
-/obj/structure/ladder/manhole
+str/obj/structure/ladder/manhole
 	name = "manhole"
 	desc = "A sturdy and heavy iron manhole cover. Foul smells escape from underneath it."
 	icon = 'icons/roguetown/misc/structure.dmi'
